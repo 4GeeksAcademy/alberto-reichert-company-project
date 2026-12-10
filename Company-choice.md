@@ -1,35 +1,35 @@
-#Yo escojo Brasaland por las siguientes razones:
+#I choose Brasaland for the following reasons:
 
-1. El área de operaciones es la que más me interesa. Me gustaría crear un sistema de manejo de inventario que muestre no solo el inventario actual, sino también otros datos, como historiales de precios, y que mande alertas cuando el stock esté bajo. Hacer que todo ese sistema trabaje en conjunto se me hace muy interesante, al igual que conocer cómo la IA y la automatización pueden ayudar en esta área.
+1. The operations area is what interests me the most. I would like to create an inventory management system that displays not only current inventory, but also other data such as price histories, and that sends alerts when stock is low. Making all of that system work together is very interesting to me, as is learning how AI and automation can help in this area.
 
-2. Otro aspecto que quiero aprender es cómo recopilar los datos de cada departamento: desde definir los requerimientos de cada área y diseñar los pipelines de datos, hasta ver todo funcionando en conjunto y llegar a los dashboards.
+2. Another aspect I want to learn is how to collect data from each department: from defining the requirements of each area and designing the data pipelines, to seeing everything working together and reaching the dashboards.
 
-3. También me ha interesado mucho la integración de todos estos sistemas, desde inventario, compras y proveedores hasta marketing, para luego generar un reporte automático para el CEO de la empresa, o para que el mismo CEO pueda revisar el estado actual de cada departamento y ver sus métricas. Es algo que quiero aprender a diseñar y construir.
+3. I have also been very interested in the integration of all these systems, from inventory, purchasing and suppliers to marketing, to then generate an automatic report for the company's CEO, or for the CEO themselves to review the current status of each department and see their metrics. This is something I want to learn to design and build.
 
-4. Creo que la capacidad de escalar un negocio es de suma importancia. Todas estas herramientas de integración, automatización e IA, junto con la estandarización de la información y los procesos, hacen que escalar sea mucho más fácil que hacerlo todo de manera manual y sin las herramientas adecuadas.
+4. I believe the ability to scale a business is extremely important. All these integration, automation and AI tools, along with the standardization of information and processes, make scaling much easier than doing everything manually and without the right tools.
 
-Las otras opciones me encantaron igualmente, pero la parte operativa y de obtención de datos de Brasaland me llamó más la atención por las aplicaciones que podría tener en sectores que me interesan.
+I loved the other options just as much, but the operational and data-gathering side of Brasaland caught my attention more because of the applications it could have in sectors I'm interested in.
 
 ##AI SUGGESTION
 
-Estas son algunas ideas de agentes que se podrían implementar:
+These are some ideas of agents that could be implemented:
 
-1. Agente de recetas y procedimientos (Recipe Knowledge Agent)
-Responde preguntas del personal de cocina sobre recetas, procedimientos y estándares, usando RAG sobre la knowledge base de formación. Cita la fuente, responde en el idioma del usuario y escala a un humano cuando no hay información fiable o el tema es sensible (alérgenos).
+1. Recipe Knowledge Agent
+Answers kitchen staff questions about recipes, procedures and standards, using RAG on the training knowledge base. Cites the source, responds in the user's language, and escalates to a human when there is no reliable information or the topic is sensitive (allergens).
 
-2. Agente de onboarding (Onboarding Tutor Agent)
-Guía al personal nuevo en su itinerario, aplica evaluaciones breves para detectar qué repasar, lleva el registro de su progreso y avisa al supervisor cuando completa una etapa o se atasca.
+2. Onboarding Tutor Agent
+Guides new staff through their itinerary, applies brief assessments to detect what needs reviewing, keeps track of their progress, and notifies the supervisor when they complete a stage or get stuck.
 
-3. Agente de analítica departamental (Department Analytics Agent)
-Asistente de lenguaje natural que recolecta métricas desde la API central y los pipelines, genera resúmenes por área y ofrece insights y recomendaciones con datos reales. Cada cifra indica su fuente y fecha, y cada jefe solo ve su área.
+3. Department Analytics Agent
+Natural language assistant that collects metrics from the central API and pipelines, generates summaries by area, and offers insights and recommendations with real data. Each figure indicates its source and date, and each manager only sees their area.
 
-4. Agente ejecutivo (Executive Insights Agent)
-Consolida los resúmenes del agente de analítica departamental en una visión global de la cadena (USD y COP), responde preguntas en lenguaje natural y envía el informe semanal cada lunes a las 7:00, con recomendaciones respaldadas por datos.
+4. Executive Insights Agent
+Consolidates the Department Analytics Agent's summaries into a global view of the chain (USD and COP), answers natural language questions, and sends the weekly report every Monday at 7:00 AM with data-backed recommendations.
 
-5. Agente de personalización y fidelización (Loyalty & Personalization Agent)
-Dentro de la app de clientes, propone promociones personalizadas a partir del comportamiento y los loyalty points del cliente. Usa un catálogo de ofertas aprobado por Marketing, respeta el consentimiento de datos y limita la frecuencia de envíos.
+5. Loyalty & Personalization Agent
+Within the customer app, proposes personalized promotions based on customer behavior and loyalty points. Uses a catalog of offers approved by Marketing, respects data consent, and limits sending frequency.
 
-6. Agente de soporte al cliente (nivel 1) (Customer Support Agent, Tier 1)
-Resuelve consultas básicas y deriva a un humano los casos complejos o sensibles, con el historial de la conversación. Etiqueta los motivos de contacto para generar insights sobre el desempeño de la app.
+6. Customer Support Agent (Tier 1)
+Resolves basic inquiries and escalates complex or sensitive cases to a human, along with the conversation history. Tags contact reasons to generate insights about app performance.
 
-Base común: el agente de recetas y el de onboarding comparten la misma knowledge base. El agente de analítica departamental y el agente ejecutivo comparten la API central, y este último se alimenta de los resúmenes del primero.
+Common foundation: The Recipe Knowledge Agent and Onboarding Tutor Agent share the same knowledge base. The Department Analytics Agent and Executive Insights Agent share the central API, and the latter is fed by the summaries from the former.
