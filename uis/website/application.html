@@ -42,7 +42,10 @@
           <h2 id="error-summary-title" class="text-lg font-bold">Revisa tus respuestas</h2>
           <ul id="error-summary-list" class="mt-2 list-inside list-disc"></ul>
         </div>
-        <div id="success-message" class="mt-8 hidden rounded-lg border border-green-700 bg-white p-5 text-green-700" role="status" tabindex="-1">Tu formulario se envió correctamente.</div>
+        <div id="success-message" class="mt-8 hidden rounded-lg border border-green-700 bg-white p-5 text-green-700" role="status" tabindex="-1">
+          <p id="success-message-text" class="font-semibold"></p>
+          <p id="success-message-note" class="mt-2 text-stone-600"></p>
+        </div>
       </div>
 
       <form class="mx-auto mt-10 max-w-3xl space-y-8" action="#" method="get">
@@ -178,14 +181,14 @@
               <p id="privacy_consent-hint" class="sr-only">Tu autorización es necesaria para completar el registro.</p>
               <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="privacy_consent" name="privacy_consent" type="checkbox" required aria-describedby="privacy_consent-hint privacy_consent-error">
               <div>
-                <label class="font-medium text-stone-900" for="privacy_consent">Autorizo el uso de mis datos para registrarme. <span class="text-red-700">(obligatorio)</span></label>
+                <label class="font-medium text-stone-900" for="privacy_consent">Autorizo a Brasaland a usar mis datos para gestionar mi registro en Brasa Points. <span class="text-red-700">(obligatorio)</span></label>
                 <p class="mt-1 text-sm text-stone-600">Tu autorización es necesaria para completar el registro.</p>
                 <p class="mt-1 text-sm text-red-700" id="privacy_consent-error"></p>
               </div>
             </div>
             <div class="flex min-h-11 items-start gap-3">
               <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="marketing_consent" name="marketing_consent" type="checkbox">
-              <label class="font-medium text-stone-900" for="marketing_consent">Acepto recibir comunicaciones de marketing (opcional).</label>
+              <label class="font-medium text-stone-900" for="marketing_consent">Quiero recibir novedades y promociones de Brasaland (opcional).</label>
             </div>
           </div>
         </fieldset>
