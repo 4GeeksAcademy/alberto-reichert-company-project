@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Brasaland, sabor a la brasa</title>
+  <desc id="desc">Ilustración decorativa de una llama sobre una parrilla.</desc>
+  <circle cx="160" cy="160" r="150" fill="#f5f5f4"/>
+  <path d="M160 44c17 29 1 45 18 63 8-15 16-22 29-29 3 26 26 44 26 83 0 43-31 75-73 75s-73-32-73-75c0-34 19-62 47-85-3 28 4 40 14 49 13-22 4-48 12-81Z" fill="#c2410c"/>
+  <path d="M160 105c12 18 0 30 13 42 4-9 10-14 17-19 1 17 14 28 14 51 0 24-18 42-44 42s-44-18-44-42c0-19 10-35 27-48-1 15 2 22 8 28 8-13 5-34 9-54Z" fill="#fbbf24"/>
+  <path d="M82 232h156M96 250h128M112 268h96" fill="none" stroke="#292524" stroke-linecap="round" stroke-width="9"/>
+  <path d="M105 228l-10 54M215 228l10 54" fill="none" stroke="#292524" stroke-linecap="round" stroke-width="8"/>
+</svg>

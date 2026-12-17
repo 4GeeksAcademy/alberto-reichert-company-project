@@ -20,6 +20,10 @@ Ensure the public website is brand-aligned, bilingual, and independent from the 
 3. **Brand-aligned.** Use Brasaland colours, fonts, and tone. The brand promise is consistent food, warm service, and fast kitchens.
 4. **Bilingual (ES + EN).** Detect or allow switching between Spanish and English. All customer-facing text must be available in both.
 5. **Separate from backoffice.** Do not share layouts, components, or routes with `uis/backoffice/`. The two UIs are independent deployments.
+6. **Allowed stack only.** Use semantic HTML5, Tailwind CSS v4, and plain JavaScript. No frameworks and no build step.
+7. **Tailwind CDN.** Load Tailwind from `https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4`. Do not use `cdn.tailwindcss.com` or `tailwind.config.js`.
+8. **Default utilities only.** Use Tailwind's default palette utility classes. Do not add `styles.css`, inline styles, or custom classes. If one appears necessary, stop and ask.
+9. **Responsive breakpoints.** Build mobile-first and use only `sm:`, `md:`, and `lg:` responsive variants.
 
 ## Reference
 
