@@ -43,8 +43,54 @@ const messages = {
     summaryItem: '{label}: {message}',
     success: '¡Gracias, {first_name}! Tus datos son correctos.',
     successNote: 'Esta es una primera versión del formulario; no se envió ningún dato.'
+  },
+  en: {
+    fields: {
+      first_name: {
+        empty: 'Enter your first name.',
+        short: 'First name must be at least 2 letters.',
+        characters: 'Use only letters, spaces, hyphens, and apostrophes in your first name.'
+      },
+      last_name: {
+        empty: 'Enter your last name.',
+        short: 'Last name must be at least 2 letters.',
+        characters: 'Use only letters, spaces, hyphens, and apostrophes in your last name.'
+      },
+      birth_date: {
+        empty: 'Enter your date of birth.',
+        invalid: 'Enter a valid date.',
+        future: 'Date of birth cannot be in the future.',
+        underage: 'You must be at least 18 to sign up.'
+      },
+      email: {
+        empty: 'Enter your email address.',
+        format: 'Enter a valid email address, such as name@example.com.'
+      },
+      country: 'Select your country.',
+      phone: {
+        empty: 'Enter your phone number.',
+        country: 'Select your country first.',
+        CO: 'A Colombian mobile number must have 10 digits and start with 3.',
+        US: 'A US phone number must have 10 valid digits, including a valid area code.'
+      },
+      city: {
+        empty: 'Enter your city.',
+        short: 'City must be at least 2 letters.',
+        characters: 'City contains characters that are not allowed.'
+      },
+      preferred_language: 'Choose your preferred language.',
+      visit_frequency: 'Tell us how often you visit.',
+      has_stamp_card: 'Tell us whether you have a Brasa Points stamp card.',
+      privacy_consent: 'You must authorize the use of your information to sign up.'
+    },
+    summary: 'Please review your answers',
+    summaryItem: '{label}: {message}',
+    success: 'Thanks, {first_name}! Your information looks good.',
+    successNote: 'This is an initial version of the form; no information was sent.'
   }
 };
+let activeLanguage = window.siteI18n?.getLanguage() || 'es';
+const activeMessages = () => messages[activeLanguage];
 
 const inputBaseClasses = [
   'border-stone-500',
@@ -106,17 +152,17 @@ const fieldOrder = [
   'privacy_consent'
 ];
 const fieldLabels = {
-  first_name: 'Nombre',
-  last_name: 'Apellido',
-  birth_date: 'Fecha de nacimiento',
-  email: 'Correo electrónico',
-  country: 'País',
-  phone: 'Teléfono',
-  city: 'Ciudad',
-  preferred_language: 'Idioma preferido',
-  visit_frequency: 'Frecuencia de visita',
-  has_stamp_card: 'Tarjeta de sellos Brasa Points',
-  privacy_consent: 'Autorización de datos'
+  first_name: 'first_name',
+  last_name: 'last_name',
+  birth_date: 'birth_date',
+  email: 'email',
+  country: 'country',
+  phone: 'phone',
+  city: 'city',
+  preferred_language: 'preferred_language',
+  visit_frequency: 'visit_frequency',
+  has_stamp_card: 'has_stamp_card',
+  privacy_consent: 'privacy_consent'
 };
 
 form.noValidate = true;
@@ -133,43 +179,43 @@ function validatePersonName(value, fieldMessages) {
 }
 
 function validateFirstName() {
-  return validatePersonName(controls.first_name.value, messages.es.fields.first_name);
+  return validatePersonName(controls.first_name.value, activeMessages().fields.first_name);
 }
 
 function validateLastName() {
-  return validatePersonName(controls.last_name.value, messages.es.fields.last_name);
+  return validatePersonName(controls.last_name.value, activeMessages().fields.last_name);
 }
 
 function validateBirthDate() {
   const control = controls.birth_date;
   const value = control.value.trim();
-  if (control.validity.badInput) return messages.es.fields.birth_date.invalid;
-  if (!value) return messages.es.fields.birth_date.empty;
+  if (control.validity.badInput) return activeMessages().fields.birth_date.invalid;
+  if (!value) return activeMessages().fields.birth_date.empty;
 
   // The browser date value is YYYY-MM-DD; compare numeric calendar parts without timezone conversion.
   // \d{4} is the year; (\d{2}) captures month and day; hyphens are the literal separators.
   const dateParts = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
-  if (!dateParts) return messages.es.fields.birth_date.invalid;
+  if (!dateParts) return activeMessages().fields.birth_date.invalid;
   const year = Number(dateParts[1]);
   const month = Number(dateParts[2]);
   const day = Number(dateParts[3]);
   const candidate = new Date(year, month - 1, day);
   if (candidate.getFullYear() !== year || candidate.getMonth() !== month - 1 || candidate.getDate() !== day) {
-    return messages.es.fields.birth_date.invalid;
+    return activeMessages().fields.birth_date.invalid;
   }
 
   const now = new Date();
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  if (candidate > today) return messages.es.fields.birth_date.future;
+  if (candidate > today) return activeMessages().fields.birth_date.future;
 
   const eighteenthBirthday = new Date(year + 18, month - 1, day);
-  if (eighteenthBirthday > today) return messages.es.fields.birth_date.underage;
+  if (eighteenthBirthday > today) return activeMessages().fields.birth_date.underage;
   return '';
 }
 
 function validateEmail() {
   const value = controls.email.value.trim();
-  if (!value) return messages.es.fields.email.empty;
+  if (!value) return activeMessages().fields.email.empty;
   // ^ and $ require the entire string; ([^@\s.]+(?:\.[^@\s.]+)*) requires a non-empty local part,
   // with no spaces, @ signs, leading/trailing dots, or consecutive dots.
   // @ is the single separator; ([^@\s.]+(?:\.[^@\s.]+)*) applies the same dot/space rules to the domain labels.
@@ -178,21 +224,21 @@ function validateEmail() {
   const emailPattern = /^([^@\s.]+(?:\.[^@\s.]+)*)@([^@\s.]+(?:\.[^@\s.]+)*)\.[A-Za-z]{2,}$/;
   const atCount = (value.match(/@/g) || []).length;
   if (value.length > 254 || atCount !== 1 || !emailPattern.test(value)) {
-    return messages.es.fields.email.format;
+    return activeMessages().fields.email.format;
   }
   return '';
 }
 
 function validateCountry() {
-  return controls.country.value ? '' : messages.es.fields.country;
+  return controls.country.value ? '' : activeMessages().fields.country;
 }
 
 function validatePhone() {
   const value = controls.phone.value.trim();
-  if (!value) return messages.es.fields.phone.empty;
+  if (!value) return activeMessages().fields.phone.empty;
 
   const country = controls.country.value;
-  if (!country) return messages.es.fields.phone.country;
+  if (!country) return activeMessages().fields.phone.country;
 
   // \s matches whitespace; the character class also removes literal hyphens and parentheses from display formatting.
   const normalized = value.replace(/[\s()-]/g, '');
@@ -204,14 +250,14 @@ function validatePhone() {
   const colombianPhone = /^3\d{9}$/;
   // ^[2-9]\d{2} checks the area code; [2-9]\d{2} checks the next three-digit group; \d{4} is the subscriber number.
   const usPhone = /^[2-9]\d{2}[2-9]\d{2}\d{4}$/;
-  if (country === 'CO' && !colombianPhone.test(digits)) return messages.es.fields.phone.CO;
-  if (country === 'US' && !usPhone.test(digits)) return messages.es.fields.phone.US;
+  if (country === 'CO' && !colombianPhone.test(digits)) return activeMessages().fields.phone.CO;
+  if (country === 'US' && !usPhone.test(digits)) return activeMessages().fields.phone.US;
   return '';
 }
 
 function validateCity() {
   const value = controls.city.value.trim();
-  const fieldMessages = messages.es.fields.city;
+  const fieldMessages = activeMessages().fields.city;
   if (!value) return fieldMessages.empty;
   if ([...value].length < 2) return fieldMessages.short;
   // ^ and $ bound the value; \p{L} accepts Unicode letters; \p{M} combining accents; spaces, periods, apostrophes and hyphens are allowed.
@@ -223,21 +269,21 @@ function validateCity() {
 function validatePreferredLanguage() {
   return controls.preferred_language.some(control => control.checked)
     ? ''
-    : messages.es.fields.preferred_language;
+    : activeMessages().fields.preferred_language;
 }
 
 function validateVisitFrequency() {
-  return controls.visit_frequency.value ? '' : messages.es.fields.visit_frequency;
+  return controls.visit_frequency.value ? '' : activeMessages().fields.visit_frequency;
 }
 
 function validateHasStampCard() {
   return controls.has_stamp_card.some(control => control.checked)
     ? ''
-    : messages.es.fields.has_stamp_card;
+    : activeMessages().fields.has_stamp_card;
 }
 
 function validatePrivacyConsent() {
-  return controls.privacy_consent.checked ? '' : messages.es.fields.privacy_consent;
+  return controls.privacy_consent.checked ? '' : activeMessages().fields.privacy_consent;
 }
 
 const validators = {
@@ -263,7 +309,7 @@ function representativeControl(name) {
 }
 
 function getControlLabel(name) {
-  return fieldLabels[name];
+  return window.siteI18n?.t(`fields.${fieldLabels[name]}`) || fieldLabels[name];
 }
 
 function applyVisualState(name, errorMessage) {
@@ -319,7 +365,7 @@ function showErrorSummary(errors) {
   clearSummary();
   for (const { name, message } of errors) {
     const item = document.createElement('li');
-    item.textContent = messages.es.summaryItem
+    item.textContent = activeMessages().summaryItem
       .replace('{label}', getControlLabel(name))
       .replace('{message}', message);
     errorSummaryList.append(item);
@@ -402,8 +448,8 @@ function handleSubmit(event) {
   }
 
   const firstName = controls.first_name.value.trim();
-  successMessageText.textContent = messages.es.success.replace('{first_name}', firstName);
-  successMessageNote.textContent = messages.es.successNote;
+  successMessageText.textContent = activeMessages().success.replace('{first_name}', firstName);
+  successMessageNote.textContent = activeMessages().successNote;
   successMessage.classList.remove('hidden');
   successMessage.focus();
 }
@@ -412,6 +458,28 @@ attachFieldEvents();
 form.addEventListener('submit', handleSubmit);
 form.addEventListener('reset', () => {
   resetFieldState();
+});
+
+window.addEventListener('site-language-change', event => {
+  activeLanguage = event.detail.language;
+  const visibleErrors = [];
+  for (const name of fieldOrder) {
+    const errorElement = errorElements[name];
+    if (errorElement.textContent.trim()) {
+      const message = validateField(name);
+      representativeControl(name).dataset.hasError = message ? 'true' : 'false';
+      visibleErrors.push({ name, message });
+    }
+  }
+  if (!errorSummary.classList.contains('hidden')) {
+    showErrorSummary(visibleErrors);
+    errorSummary.querySelector('#error-summary-title').textContent = activeMessages().summary;
+  }
+  if (!successMessage.classList.contains('hidden')) {
+    const firstName = controls.first_name.value.trim();
+    successMessageText.textContent = activeMessages().success.replace('{first_name}', firstName);
+    successMessageNote.textContent = activeMessages().successNote;
+  }
 });
 
 if (submitButton) submitButton.disabled = false;

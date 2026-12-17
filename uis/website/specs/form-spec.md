@@ -6,21 +6,21 @@ Team design based on BRIEFING.md needs. BRIEFING.md does not define these fields
 
 Use each field name as both its `name` and `id`. For radio and checkbox groups, use the field name plus the value as the id (for example, `has_stamp_card_yes`).
 
-| Field | Type | Required | Values / rule | Messages (es) |
-|---|---|---|---|---|
-| first_name | text | yes | 2–50 characters; letters, spaces, accents, hyphens, apostrophes | Empty: "Escribe tu nombre." Short: "El nombre debe tener al menos 2 letras." Characters: "El nombre solo puede llevar letras, espacios, guiones y apóstrofos." |
-| last_name | text | yes | Same as first_name | Empty: "Escribe tu apellido." Short: "El apellido debe tener al menos 2 letras." Characters: "El apellido solo puede llevar letras, espacios, guiones y apóstrofos." |
-| birth_date | date | yes | Real date, 1900 or later, not in the future, 18 or older today | Empty: "Indica tu fecha de nacimiento." Invalid: "Escribe una fecha válida." Future: "La fecha no puede ser futura." Under 18: "Debes tener 18 años o más para registrarte." |
-| email | email | yes | Exactly one @, with non-empty text before it and no spaces; domain has at least one dot and ends in 2 or more letters; neither part starts or ends with a dot or contains consecutive dots; max 254 characters | Empty: "Escribe tu correo electrónico." Format: "Escribe un correo válido, por ejemplo nombre@correo.com." |
-| country | select | yes | CO = Colombia, US = Estados Unidos | "Selecciona tu país." |
-| phone | tel | yes | Ignore spaces, hyphens, parentheses and a leading +57 or +1 that matches the country. CO: 10 digits starting with 3. US: 10 digits, with the area code and the next group each starting with 2–9 | Empty: "Escribe tu teléfono." No country: "Selecciona primero tu país." CO: "El celular colombiano debe tener 10 dígitos y empezar por 3." US: "El teléfono de Estados Unidos debe tener 10 dígitos válidos, incluido el código de área." |
-| city | text | yes | 2–60 characters; letters, spaces, accents, periods, hyphens, apostrophes | Empty: "Escribe tu ciudad." Short: "La ciudad debe tener al menos 2 letras." Characters: "La ciudad contiene caracteres no permitidos." |
-| preferred_language | radio | yes | es = Español, en = English | "Elige tu idioma preferido." |
-| visit_frequency | select | yes | first_time = Es mi primera vez, occasionally = De vez en cuando, monthly = Cada mes, weekly = Cada semana | "Indica con qué frecuencia nos visitas." |
-| has_stamp_card | radio | yes | yes = Sí, no = No | "Indica si tienes una tarjeta de sellos Brasa Points." |
-| interests | checkbox group | no | new_dishes = Nuevos platos, promotions = Promociones, online_ordering = Pedidos en línea. Zero or more | None |
-| privacy_consent | checkbox | yes | Must be checked | "Debes autorizar el uso de tus datos para registrarte." |
-| marketing_consent | checkbox | no | Unchecked by default | None |
+| Field | Type | Required | Values / rule | Messages (es) | Messages (en) |
+|---|---|---|---|---|---|
+| first_name | text | yes | 2–50 characters; letters, spaces, accents, hyphens, apostrophes | Empty: "Escribe tu nombre." Short: "El nombre debe tener al menos 2 letras." Characters: "El nombre solo puede llevar letras, espacios, guiones y apóstrofos." | Empty: "Enter your first name." Short: "First name must be at least 2 letters." Characters: "Use only letters, spaces, hyphens, and apostrophes in your first name." |
+| last_name | text | yes | Same as first_name | Empty: "Escribe tu apellido." Short: "El apellido debe tener al menos 2 letras." Characters: "El apellido solo puede llevar letras, espacios, guiones y apóstrofos." | Empty: "Enter your last name." Short: "Last name must be at least 2 letters." Characters: "Use only letters, spaces, hyphens, and apostrophes in your last name." |
+| birth_date | date | yes | Real date, 1900 or later, not in the future, 18 or older today | Empty: "Indica tu fecha de nacimiento." Invalid: "Escribe una fecha válida." Future: "La fecha no puede ser futura." Under 18: "Debes tener 18 años o más para registrarte." | Empty: "Enter your date of birth." Invalid: "Enter a valid date." Future: "Date of birth cannot be in the future." Under 18: "You must be at least 18 to sign up." |
+| email | email | yes | Exactly one @, with non-empty text before it and no spaces; domain has at least one dot and ends in 2 or more letters; neither part starts or ends with a dot or contains consecutive dots; max 254 characters | Empty: "Escribe tu correo electrónico." Format: "Escribe un correo válido, por ejemplo nombre@correo.com." | Empty: "Enter your email address." Format: "Enter a valid email address, such as name@example.com." |
+| country | select | yes | CO = Colombia, US = Estados Unidos | "Selecciona tu país." | "Select your country." |
+| phone | tel | yes | Ignore spaces, hyphens, parentheses and a leading +57 or +1 that matches the country. CO: 10 digits starting with 3. US: 10 digits, with the area code and the next group each starting with 2–9 | Empty: "Escribe tu teléfono." No country: "Selecciona primero tu país." CO: "El celular colombiano debe tener 10 dígitos y empezar por 3." US: "El teléfono de Estados Unidos debe tener 10 dígitos válidos, incluido el código de área." | Empty: "Enter your phone number." No country: "Select your country first." CO: "A Colombian mobile number must have 10 digits and start with 3." US: "A US phone number must have 10 valid digits, including a valid area code." |
+| city | text | yes | 2–60 characters; letters, spaces, accents, periods, hyphens, apostrophes | Empty: "Escribe tu ciudad." Short: "La ciudad debe tener al menos 2 letras." Characters: "La ciudad contiene caracteres no permitidos." | Empty: "Enter your city." Short: "City must be at least 2 letters." Characters: "City contains characters that are not allowed." |
+| preferred_language | radio | yes | es = Español, en = English | "Elige tu idioma preferido." | "Choose your preferred language." |
+| visit_frequency | select | yes | first_time = Es mi primera vez, occasionally = De vez en cuando, monthly = Cada mes, weekly = Cada semana | "Indica con qué frecuencia nos visitas." | "Tell us how often you visit." |
+| has_stamp_card | radio | yes | yes = Sí, no = No | "Indica si tienes una tarjeta de sellos Brasa Points." | "Tell us whether you have a Brasa Points stamp card." |
+| interests | checkbox group | no | new_dishes = Nuevos platos, promotions = Promociones, online_ordering = Pedidos en línea. Zero or more | None | None |
+| privacy_consent | checkbox | yes | Must be checked | "Debes autorizar el uso de tus datos para registrarte." | "You must authorize the use of your information to sign up." |
+| marketing_consent | checkbox | no | Unchecked by default | None | None |
 
 ### Fieldsets
 
