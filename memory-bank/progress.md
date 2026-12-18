@@ -2,40 +2,66 @@
 
 Current milestone state, what has been delivered, and what comes next.
 
-**Last updated:** 2026-12-10
+**Last updated:** 2026-12-18
 
 ---
 
-## Current milestone: Agent infrastructure (Parts 0–5)
+## Current milestone: Public website — Part 7a
+
+**Goal:** Build the Brasaland public website incrementally, preserving the approved form contract and bilingual customer experience.
+
+### Website delivery
+
+| Part | What was done |
+|---|---|
+| Parts 0–3 | Approved form contract, website rules, Spanish landing page, and registration form |
+| Parts 4–4b | Client-side validation, email syntax protections, reset behavior, and regression tests |
+| Part 5 | Spanish/English UI, persistent accessible language switch, bilingual validation/success copy, and responsive/accessibility checks |
+| Part 6a | aXe accessibility audit + report in `brasaland-check/audit-report.md` |
+| Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
+| Part 6c | Chromium `<input type="date">` Tab trapping — removed `keydown` intercept; relies on native blur (Tab x3 or click away) + `validity.badInput` check in `validateBirthDate()` |
+| Part 7a | Added `uis/website/README.md` with stack/files, local run instructions, Codespaces port visibility, form-spec context, and known limits |
+
+### Test artifacts
+
+Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` suite includes keyboard-typed incomplete date test cases (click-away and Tab-x3) in both locales.
+
+### Next steps
+
+- Part 7a documentation is ready for review; no commit has been made for this documentation update yet.
+
+---
+
+## Agent infrastructure (Parts 0–4b)
 
 **Goal:** Give AI agents persistent context and rules BEFORE any features are built.
 
-### Delivered so far
+### Delivered
 
 | Part | What was done |
 |---|---|
 | Part 0 | BRIEFING.md read and validated; repo structure inspected; root READMEs updated from `CONTEXT.md` → `BRIEFING.md` references |
-| Part 1 | `memory-bank/` created with 6 files (this index, project brief, tech context, decisions log, conventions, progress tracker) |
+| Part 1 | `memory-bank/` created with 6 files (this index, project brief, tech context, decisions, conventions, progress tracker) |
 | Part 2 | `AGENTS.md` created with 6 sections (session start, where code goes, pre-commit workflow, protected paths, memory hygiene, pointers) |
 | Part 3 | `.agents/README.md` + 7 rules created (security, structure, website, backoffice, services, data-integrity, accessibility) |
 | Part 4b | Implemented 3 skills (update-memory-bank, scaffold-service, bilingual-content-check) and indexed them in `.agents/README.md` |
 
-### What has NOT been built (and should not be)
+### Still not built
 
-- No user-facing applications (`uis/website/`, `uis/backoffice/`)
+- No internal backoffice application (`uis/backoffice/`)
 - No backend services (`services/`)
 - No agents or MCP servers
 - No data pipelines, datasets, or evaluations
 - No workflows or automations
 - No CI/CD, Docker, or deployment config
 
-### Next steps (Part 5 remaining)
+### Next steps
 
-- Part 5 — Final wiring, commit, push, and PR
+- Agent infrastructure is complete for its initial milestone.
 
 ### Known gaps
 
 - `.gitignore` exists but is empty (0 bytes) — should be populated.
 - No root `package.json` or `pyproject.toml` — no workspace runner configured.
 - No `docker-compose.yml` for local orchestration.
-- `uis/website/`, `uis/backoffice/`, and any `services/*/` subdirectories do not exist yet — only their READMEs and the root README guidance.
+- `uis/backoffice/` and any `services/*/` subdirectories do not exist yet — only their READMEs and the root README guidance.
