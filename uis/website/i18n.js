@@ -80,7 +80,7 @@ const translations = {
       ogLocale: 'en_US',
       ogDescription: 'Get to know Brasaland: founded in Medellín, we bring our food to Colombia and Florida.',
       navHistory: 'Our story', navWhy: 'Why Brasaland', navLocations: 'Our locations', navPoints: 'Brasa Points',
-      eyebrow: 'Brasaland · Proudly from Medellín', heroTitle: 'Grilled flavor, served with a familiar warmth.',
+      eyebrow: 'Brasaland · Proudly from Medellín', heroTitle: 'The flavor of the grill, with the same warmth as always.',
       heroText: 'Enjoy the same food in Medellín or Miami, with warm, consistent service and a kitchen that moves quickly.',
       heroAlt: 'Illustration of a flame above a grill.', historyTitle: 'Our story',
       historyText: 'Brasaland began in Medellín in 2008 as a family-run restaurant. Today, we have 14 company-owned restaurants across Colombia and Florida.',
@@ -102,7 +102,7 @@ const translations = {
       heading: 'Join Brasa Points', intro: 'Share a few details to sign up for our loyalty program, then tell us what updates you would like to hear about.',
       requiredNote: 'Complete all fields marked required before submitting the form.',
       personalSection: 'About you', contactSection: 'Contact and location', experienceSection: 'Your Brasaland experience',
-      permissionsSection: 'Your choices', privacyConsent: 'I authorize Brasaland to use my information to manage my Brasa Points registration.',
+      permissionsSection: 'Permissions', privacyConsent: 'I authorize Brasaland to use my information to manage my Brasa Points registration.',
       marketingConsent: 'I’d like to receive Brasaland news and promotions (optional).', submit: 'Join Brasa Points', reset: 'Clear form'
     },
     fields: {

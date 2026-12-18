@@ -34,6 +34,10 @@ Use each field name as both its `name` and `id`. For radio and checkbox groups, 
 - When `country` changes, KEEP the phone value and re-validate it if it is not empty.
 - Not collected here: points and member ID (created by the system), and order history (from the points of sale). Favourite location and dishes wait for the real lists.
 
+### Implementation notes
+
+- `first_name` (maxlength="50"), `last_name` (maxlength="50"), and `city` (maxlength="60") use HTML `maxlength` as the authoritative upper bound. Browser-side, the attribute clips the input value before JavaScript validation runs, so a value exceeding the limit is never submitted and produces no validation error. If the server-side limit differs, replicate the same `maxlength` on the server.
+
 ## Section B: Public-safe facts (with BRIEFING.md lines)
 
 - Grilled food restaurant chain, founded in 2008 in Medellín as a single family-run location (7)

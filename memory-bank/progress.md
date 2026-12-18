@@ -2,7 +2,7 @@
 
 Current milestone state, what has been delivered, and what comes next.
 
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-18
 
 ---
 
@@ -17,13 +17,17 @@ Current milestone state, what has been delivered, and what comes next.
 | Parts 0–3 | Approved form contract, website rules, Spanish landing page, and registration form |
 | Parts 4–4b | Client-side validation, email syntax protections, reset behavior, and regression tests |
 | Part 5 | Spanish/English UI, persistent accessible language switch, bilingual validation/success copy, and responsive/accessibility checks |
+| Part 6a | aXe accessibility audit + report in `brasaland-check/audit-report.md` |
+| Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
+| Part 6c | Chromium `<input type="date">` Tab trapping workaround — `keydown` handler forces `blur()` on badInput so validation fires on Tab away |
 
-Part 5 checks: ES/EN dictionaries have matching keys; browser checks passed at 375, 768, and 1280px; axe reported zero violations; email regression cases passed in both locales. Test artifacts are under `/tmp/brasaland-check`.
+### Test artifacts
+
+Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` suite includes keyboard-typed incomplete date test cases in both locales.
 
 ### Next steps
 
-- Stop after Part 5 and wait for the next explicitly scoped part.
-- No commit has been made for Part 5 yet.
+- No commit has been made for Part 6c yet.
 
 ---
 
