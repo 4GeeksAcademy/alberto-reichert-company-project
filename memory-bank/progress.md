@@ -19,15 +19,15 @@ Current milestone state, what has been delivered, and what comes next.
 | Part 5 | Spanish/English UI, persistent accessible language switch, bilingual validation/success copy, and responsive/accessibility checks |
 | Part 6a | aXe accessibility audit + report in `brasaland-check/audit-report.md` |
 | Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
-| Part 6c | Chromium `<input type="date">` Tab trapping workaround — `keydown` handler forces `blur()` on badInput so validation fires on Tab away |
+| Part 6c | Chromium `<input type="date">` Tab trapping — removed `keydown` intercept; relies on native blur (Tab x3 or click away) + `validity.badInput` check in `validateBirthDate()` |
 
 ### Test artifacts
 
-Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` suite includes keyboard-typed incomplete date test cases in both locales.
+Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` suite includes keyboard-typed incomplete date test cases (click-away and Tab-x3) in both locales.
 
 ### Next steps
 
-- No commit has been made for Part 6c yet.
+- Part 6c committed and pushed.
 
 ---
 

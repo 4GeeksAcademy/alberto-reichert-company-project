@@ -408,25 +408,6 @@ function attachFieldEvents() {
     for (const control of fieldControls) {
       control.dataset.hasError = 'false';
       control.addEventListener('blur', () => handleBlur(name));
-      // Chromium traps Tab inside <input type="date"> when the value is
-      // incomplete (badInput). Force blur so validation runs in that case.
-      if (control.type === 'date') {
-        control.addEventListener('keydown', (e) => {
-          if (e.key === 'Tab' && control.validity.badInput) {
-            e.preventDefault();
-            control.blur();
-            // Move focus to the next focusable element.
-            const focusable = document.querySelectorAll(
-              'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-            );
-            const idx = Array.prototype.indexOf.call(focusable, control);
-            const next = e.shiftKey
-              ? focusable[Math.max(0, idx - 1)]
-              : focusable[Math.min(focusable.length - 1, idx + 1)];
-            if (next) next.focus();
-          }
-        });
-      }
       if (control.tagName === 'SELECT' || control.type === 'radio' || control.type === 'checkbox') {
         control.addEventListener('change', () => handleChange(name));
       } else {
