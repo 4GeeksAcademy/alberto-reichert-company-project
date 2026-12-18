@@ -6,7 +6,7 @@ Current milestone state, what has been delivered, and what comes next.
 
 ---
 
-## Current milestone: Public website — Part 5
+## Current milestone: Public website — Part 7a
 
 **Goal:** Build the Brasaland public website incrementally, preserving the approved form contract and bilingual customer experience.
 
@@ -20,6 +20,7 @@ Current milestone state, what has been delivered, and what comes next.
 | Part 6a | aXe accessibility audit + report in `brasaland-check/audit-report.md` |
 | Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
 | Part 6c | Chromium `<input type="date">` Tab trapping — removed `keydown` intercept; relies on native blur (Tab x3 or click away) + `validity.badInput` check in `validateBirthDate()` |
+| Part 7a | Added `uis/website/README.md` with stack/files, local run instructions, Codespaces port visibility, form-spec context, and known limits |
 
 ### Test artifacts
 
@@ -27,7 +28,7 @@ Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` s
 
 ### Next steps
 
-- Part 6c committed and pushed.
+- Part 7a documentation is ready for review; no commit has been made for this documentation update yet.
 
 ---
 
