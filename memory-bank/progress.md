@@ -2,11 +2,11 @@
 
 Current milestone state, what has been delivered, and what comes next.
 
-**Last updated:** 2026-12-18
+**Last updated:** 2027-01-01
 
 ---
 
-## Current milestone: Public website — Part 7a
+## Current milestone: Public website — SEO, FAQ, and navigation
 
 **Goal:** Build the Brasaland public website incrementally, preserving the approved form contract and bilingual customer experience.
 
@@ -21,6 +21,8 @@ Current milestone state, what has been delivered, and what comes next.
 | Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
 | Part 6c | Chromium `<input type="date">` Tab trapping — removed `keydown` intercept; relies on native blur (Tab x3 or click away) + `validity.badInput` check in `validateBirthDate()` |
 | Part 7a | Added `uis/website/README.md` with stack/files, local run instructions, Codespaces port visibility, form-spec context, and known limits |
+| SEO phases 1–3 | Approved SEO spec; added bilingual metadata, JSON-LD, favicon, and a visible bilingual FAQ with FAQPage schema |
+| Navigation | Added a shared responsive bilingual header, keyboard-accessible mobile menu, and navigation specification |
 
 ### Test artifacts
 
@@ -28,7 +30,7 @@ Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` s
 
 ### Next steps
 
-- Part 7a documentation is ready for review; no commit has been made for this documentation update yet.
+- Await review of the responsive navigation.
 
 ---
 
