@@ -1,5 +1,96 @@
 @import "tailwindcss" source(none);
 
+@theme {
+	--color-charcoal: #1C1512;
+	--color-cream: #FFF3DF;
+	--color-orange: #F26A1B;
+	--color-gold: #FFB627;
+	--color-rust: #9C3410;
+	--color-green: #0E4A35;
+	--color-teal: #0F6B66;
+
+	--font-display: "Big Shoulders Display", Impact, sans-serif;
+	--font-figtree: "Figtree", system-ui, sans-serif;
+}
+
+@font-face {
+	font-family: "Big Shoulders Display";
+	font-style: normal;
+	font-weight: 800;
+	font-display: swap;
+	src: url("./fonts/big-shoulders-display-latin-800-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Figtree";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("./fonts/figtree-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Figtree";
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url("./fonts/figtree-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Figtree";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("./fonts/figtree-latin-700-normal.woff2") format("woff2");
+}
+
+@layer base {
+	body {
+		font-family: var(--font-figtree);
+	}
+
+	h1, h2, h3, h4, h5, h6 {
+		font-family: var(--font-display);
+		font-weight: 800;
+	}
+}
+
+.hero-art {
+	display: block;
+	width: 100%;
+	height: 330px;
+	object-fit: contain;
+	object-position: right bottom;
+}
+
+@media (min-width: 768px) {
+	.hero-art {
+		height: 380px;
+	}
+}
+
+@media (min-width: 1024px) {
+	#inicio::before {
+		content: "";
+		position: absolute;
+		left: 0;
+		bottom: 0;
+		width: max(0px, calc(100% - 1280px + 960px));
+		height: 88px;
+		background: url("./hero-coals.svg") right 960px bottom / 960px 88px repeat-x;
+	}
+
+	.hero-art {
+		position: absolute;
+		right: 0;
+		bottom: 0;
+		z-index: 0;
+		width: min(100%, 1280px);
+		height: 680px;
+	}
+}
+
 @source "./index.html";
 @source "./application.html";
 @source "./i18n.js";

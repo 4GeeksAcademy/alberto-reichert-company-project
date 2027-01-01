@@ -14,6 +14,8 @@
     <meta name="twitter:description" content="Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades." data-i18n-attr="content:form.twitterDescription">
     <title data-i18n="form.title">Únete a Brasa Points | Programa de lealtad de Brasaland</title>
     <link rel="stylesheet" href="assets/site.css">
+    <link rel="preload" href="assets/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <script src="i18n.js" defer></script>
     <script src="nav.js" defer></script>
     <script src="validation.js" defer></script>
@@ -70,24 +72,24 @@
       }
     </script>
   </head>
-  <body class="bg-stone-50 text-stone-900">
-    <a class="sr-only rounded-md bg-stone-50 px-4 py-3 text-stone-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
+  <body class="bg-stone-50 font-figtree text-stone-900">
+    <a class="sr-only rounded-md bg-cream px-4 py-3 text-charcoal focus:not-sr-only focus:fixed focus:left-4 focus:top-20 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
 
-    <header class="border-b border-stone-200 bg-stone-50">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-4 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
-        <a class="order-1 inline-flex min-h-11 items-center text-2xl font-bold tracking-tight text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome" data-i18n="common.brand">Brasaland</a>
-        <button class="order-2 ml-auto min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
+    <header class="relative z-20 bg-charcoal text-cream">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
+        <a class="order-1 inline-flex min-h-11 items-center gap-2 font-display text-3xl font-extrabold tracking-tight text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome"><svg class="h-8 w-6 shrink-0" viewBox="0 0 26 34" aria-hidden="true" focusable="false"><path d="M13 0C15 8 25 12 25 22C25 29 20 34 13 34C6 34 1 29 1 22C1 16 5 13 6 8C9 10 10 13 10 15C13 11 14 6 13 0Z" fill="var(--color-orange)"></path><path d="M14 15C15 20 19 21 19 26C19 30 16 32 13 32C10 32 7 30 7 26C7 23 9 22 10 19C12 20 12 21 12 22C14 20 14 18 14 15Z" fill="var(--color-gold)"></path></svg><span data-i18n="common.brand">Brasaland</span></a>
+        <button class="order-2 ml-auto min-h-11 rounded-md border-2 border-cream px-3 py-2 font-semibold text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
         <nav id="primary-navigation" class="order-4 w-full lg:order-2 lg:w-auto" aria-label="Navegación principal" data-i18n-attr="aria-label:common.primaryNav">
-          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-3 xl:gap-6">
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#preguntas-frecuentes" data-i18n="home.navFaq">Preguntas frecuentes</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#contacto" data-i18n="home.navContact">Contacto</a></li>
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-2 xl:gap-5">
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#preguntas-frecuentes" data-i18n="home.navFaq">Preguntas frecuentes</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#contacto" data-i18n="home.navContact">Contacto</a></li>
           </ul>
         </nav>
-        <button class="order-3 min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" lang="en" data-language-toggle aria-label="English" data-i18n-attr="aria-label:common.languageAction,lang:common.languageTargetLang"><span data-language-current>English</span></button>
+        <button class="order-3 min-h-11 rounded-md bg-cream px-4 py-2 font-bold text-charcoal focus:outline-2 focus:outline-offset-2 focus:outline-gold" type="button" lang="en" data-language-toggle aria-label="English" data-i18n-attr="aria-label:common.languageAction,lang:common.languageTargetLang"><span data-language-current>English</span></button>
       </div>
     </header>
 
@@ -115,19 +117,19 @@
             <div>
               <label class="block font-semibold text-stone-900" for="first_name"><span data-i18n="fields.first_name">Nombre</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="first_name-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.name">Escribe entre 2 y 50 caracteres.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="first_name" name="first_name" type="text" autocomplete="given-name" inputmode="text" minlength="2" maxlength="50" required aria-describedby="first_name-hint first_name-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="first_name" name="first_name" type="text" autocomplete="given-name" inputmode="text" minlength="2" maxlength="50" required aria-describedby="first_name-hint first_name-error">
               <p class="mt-1 text-sm text-red-700" id="first_name-error"></p>
             </div>
             <div>
               <label class="block font-semibold text-stone-900" for="last_name"><span data-i18n="fields.last_name">Apellido</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="last_name-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.name">Escribe entre 2 y 50 caracteres.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="last_name" name="last_name" type="text" autocomplete="family-name" inputmode="text" minlength="2" maxlength="50" required aria-describedby="last_name-hint last_name-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="last_name" name="last_name" type="text" autocomplete="family-name" inputmode="text" minlength="2" maxlength="50" required aria-describedby="last_name-hint last_name-error">
               <p class="mt-1 text-sm text-red-700" id="last_name-error"></p>
             </div>
             <div class="md:col-span-2">
               <label class="block font-semibold text-stone-900" for="birth_date"><span data-i18n="fields.birth_date">Fecha de nacimiento</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="birth_date-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.birth_date">Debes tener 18 años o más. La fecha debe ser de 1900 en adelante.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="birth_date" name="birth_date" type="date" autocomplete="bday" min="1900-01-01" max="2008-12-17" required aria-describedby="birth_date-hint birth_date-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="birth_date" name="birth_date" type="date" autocomplete="bday" min="1900-01-01" max="2008-12-17" required aria-describedby="birth_date-hint birth_date-error">
               <p class="mt-1 text-sm text-red-700" id="birth_date-error"></p>
             </div>
           </div>
@@ -139,13 +141,13 @@
             <div>
               <label class="block font-semibold text-stone-900" for="email"><span data-i18n="fields.email">Correo electrónico</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="email-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.email">Usaremos un formato de correo válido para contactarte.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="email-hint email-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="email-hint email-error">
               <p class="mt-1 text-sm text-red-700" id="email-error"></p>
             </div>
             <div>
               <label class="block font-semibold text-stone-900" for="country"><span data-i18n="fields.country">País</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="country-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.country">Selecciona Colombia o Estados Unidos.</p>
-              <select class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="country" name="country" autocomplete="country" required aria-describedby="country-hint country-error">
+              <select class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="country" name="country" autocomplete="country" required aria-describedby="country-hint country-error">
                 <option value="" data-i18n="options.countryPlaceholder">Selecciona un país</option>
                 <option value="CO" data-i18n="options.countryCO">Colombia</option>
                 <option value="US" data-i18n="options.countryUS">Estados Unidos</option>
@@ -155,13 +157,13 @@
             <div>
               <label class="block font-semibold text-stone-900" for="phone"><span data-i18n="fields.phone">Teléfono</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="phone-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.phone">Incluye el número de tu país; puedes usar espacios, guiones, paréntesis o el prefijo correspondiente.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
               <p class="mt-1 text-sm text-red-700" id="phone-error"></p>
             </div>
             <div>
               <label class="block font-semibold text-stone-900" for="city"><span data-i18n="fields.city">Ciudad</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="city-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.city">Escribe entre 2 y 60 caracteres.</p>
-              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="city" name="city" type="text" autocomplete="address-level2" inputmode="text" minlength="2" maxlength="60" required aria-describedby="city-hint city-error">
+              <input class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="city" name="city" type="text" autocomplete="address-level2" inputmode="text" minlength="2" maxlength="60" required aria-describedby="city-hint city-error">
               <p class="mt-1 text-sm text-red-700" id="city-error"></p>
             </div>
             <fieldset class="md:col-span-2">
@@ -169,11 +171,11 @@
               <p id="preferred_language-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.preferred_language">Elige el idioma en que prefieres comunicarte.</p>
               <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:gap-6">
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="preferred_language_es" name="preferred_language" type="radio" value="es" required aria-describedby="preferred_language-hint preferred_language-error">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="preferred_language_es" name="preferred_language" type="radio" value="es" required aria-describedby="preferred_language-hint preferred_language-error">
                   <label class="font-medium text-stone-900" for="preferred_language_es" data-i18n="options.spanish">Español</label>
                 </div>
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="preferred_language_en" name="preferred_language" type="radio" value="en" required aria-describedby="preferred_language-hint preferred_language-error">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="preferred_language_en" name="preferred_language" type="radio" value="en" required aria-describedby="preferred_language-hint preferred_language-error">
                   <label class="font-medium text-stone-900" for="preferred_language_en" data-i18n="options.english">English</label>
                 </div>
               </div>
@@ -188,7 +190,7 @@
             <div>
               <label class="block font-semibold text-stone-900" for="visit_frequency"><span data-i18n="fields.visit_frequency">¿Con qué frecuencia nos visitas?</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
               <p id="visit_frequency-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.visit_frequency">Selecciona la opción que mejor te describe.</p>
-              <select class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="visit_frequency" name="visit_frequency" required aria-describedby="visit_frequency-hint visit_frequency-error">
+              <select class="mt-2 min-h-11 w-full rounded-md border border-stone-500 bg-stone-50 px-3 py-2 text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="visit_frequency" name="visit_frequency" required aria-describedby="visit_frequency-hint visit_frequency-error">
                 <option value="" data-i18n="options.frequencyPlaceholder">Selecciona una opción</option>
                 <option value="first_time" data-i18n="options.firstTime">Es mi primera vez</option>
                 <option value="occasionally" data-i18n="options.occasionally">De vez en cuando</option>
@@ -202,11 +204,11 @@
               <p id="has_stamp_card-hint" class="mt-1 text-sm text-stone-600" data-i18n="hints.has_stamp_card">Indica si ya tienes una tarjeta de sellos.</p>
               <div class="mt-2 flex gap-6">
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="has_stamp_card_yes" name="has_stamp_card" type="radio" value="yes" required aria-describedby="has_stamp_card-hint has_stamp_card-error">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="has_stamp_card_yes" name="has_stamp_card" type="radio" value="yes" required aria-describedby="has_stamp_card-hint has_stamp_card-error">
                   <label class="font-medium text-stone-900" for="has_stamp_card_yes" data-i18n="options.yes">Sí</label>
                 </div>
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="has_stamp_card_no" name="has_stamp_card" type="radio" value="no" required aria-describedby="has_stamp_card-hint has_stamp_card-error">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="has_stamp_card_no" name="has_stamp_card" type="radio" value="no" required aria-describedby="has_stamp_card-hint has_stamp_card-error">
                   <label class="font-medium text-stone-900" for="has_stamp_card_no" data-i18n="options.no">No</label>
                 </div>
               </div>
@@ -217,15 +219,15 @@
               <!-- html-validate-disable form-dup-name -->
               <div class="mt-2 grid gap-3 sm:grid-cols-2">
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="interests_new_dishes" name="interests" type="checkbox" value="new_dishes">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="interests_new_dishes" name="interests" type="checkbox" value="new_dishes">
                   <label class="font-medium text-stone-900" for="interests_new_dishes" data-i18n="options.newDishes">Nuevos platos</label>
                 </div>
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="interests_promotions" name="interests" type="checkbox" value="promotions">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="interests_promotions" name="interests" type="checkbox" value="promotions">
                   <label class="font-medium text-stone-900" for="interests_promotions" data-i18n="options.promotions">Promociones</label>
                 </div>
                 <div class="flex min-h-11 items-center gap-3">
-                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="interests_online_ordering" name="interests" type="checkbox" value="online_ordering">
+                  <input class="h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="interests_online_ordering" name="interests" type="checkbox" value="online_ordering">
                   <label class="font-medium text-stone-900" for="interests_online_ordering" data-i18n="options.onlineOrdering">Pedidos en línea</label>
                 </div>
               </div>
@@ -239,7 +241,7 @@
           <div class="grid gap-6">
             <div class="flex min-h-11 items-start gap-3">
                 <p id="privacy_consent-hint" class="sr-only" data-i18n="hints.privacyConsent">Tu autorización es necesaria para completar el registro.</p>
-              <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="privacy_consent" name="privacy_consent" type="checkbox" required aria-describedby="privacy_consent-hint privacy_consent-error">
+              <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="privacy_consent" name="privacy_consent" type="checkbox" required aria-describedby="privacy_consent-hint privacy_consent-error">
               <div>
                 <label class="font-medium text-stone-900" for="privacy_consent"><span data-i18n="form.privacyConsent">Autorizo a Brasaland a usar mis datos para gestionar mi registro en Brasa Points.</span> <span class="text-red-700" data-i18n="common.required">(obligatorio)</span></label>
                 <p class="mt-1 text-sm text-stone-600" data-i18n="hints.privacyConsent">Tu autorización es necesaria para completar el registro.</p>
@@ -247,15 +249,15 @@
               </div>
             </div>
             <div class="flex min-h-11 items-start gap-3">
-              <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" id="marketing_consent" name="marketing_consent" type="checkbox">
+              <input class="mt-1 h-5 w-5 accent-orange-700 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" id="marketing_consent" name="marketing_consent" type="checkbox">
               <label class="font-medium text-stone-900" for="marketing_consent" data-i18n="form.marketingConsent">Quiero recibir novedades y promociones de Brasaland (opcional).</label>
             </div>
           </div>
         </fieldset>
 
         <div class="flex flex-col gap-3 sm:flex-row">
-          <button class="inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="submit" data-i18n="form.submit">Unirme a Brasa Points</button>
-          <button class="inline-flex min-h-12 items-center justify-center rounded-lg border border-stone-500 bg-stone-50 px-6 py-3 font-bold text-stone-900 hover:bg-stone-100 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="reset" data-i18n="form.reset">Limpiar formulario</button>
+          <button class="inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" type="submit" data-i18n="form.submit">Unirme a Brasa Points</button>
+          <button class="inline-flex min-h-12 items-center justify-center rounded-lg border border-stone-500 bg-stone-50 px-6 py-3 font-bold text-stone-900 hover:bg-stone-100 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" type="reset" data-i18n="form.reset">Limpiar formulario</button>
         </div>
       </form>
     </main>

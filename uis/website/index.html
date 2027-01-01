@@ -14,6 +14,8 @@
     <meta name="twitter:description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.twitterDescription">
     <title data-i18n="home.title">Brasaland | Restaurantes a la brasa en Colombia y Florida</title>
     <link rel="stylesheet" href="assets/site.css">
+    <link rel="preload" href="assets/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <script src="i18n.js" defer></script>
     <script src="nav.js" defer></script>
     <script type="application/ld+json" id="website-schema">
@@ -124,40 +126,38 @@
       }
     </script>
   </head>
-  <body class="bg-stone-50 text-stone-900">
-    <a class="sr-only rounded-md bg-stone-50 px-4 py-3 text-stone-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
+  <body class="bg-stone-50 font-figtree text-stone-900">
+    <a class="sr-only rounded-md bg-cream px-4 py-3 text-charcoal focus:not-sr-only focus:fixed focus:left-4 focus:top-20 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
 
-    <header class="border-b border-stone-200 bg-stone-50">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-4 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
-        <a class="order-1 inline-flex min-h-11 items-center text-2xl font-bold tracking-tight text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome" data-i18n="common.brand">Brasaland</a>
-        <button class="order-2 ml-auto min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
+    <header class="relative z-20 bg-charcoal text-cream">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
+        <a class="order-1 inline-flex min-h-11 items-center gap-2 font-display text-3xl font-extrabold tracking-tight text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome"><svg class="h-8 w-6 shrink-0" viewBox="0 0 26 34" aria-hidden="true" focusable="false"><path d="M13 0C15 8 25 12 25 22C25 29 20 34 13 34C6 34 1 29 1 22C1 16 5 13 6 8C9 10 10 13 10 15C13 11 14 6 13 0Z" fill="var(--color-orange)"></path><path d="M14 15C15 20 19 21 19 26C19 30 16 32 13 32C10 32 7 30 7 26C7 23 9 22 10 19C12 20 12 21 12 22C14 20 14 18 14 15Z" fill="var(--color-gold)"></path></svg><span data-i18n="common.brand">Brasaland</span></a>
+        <button class="order-2 ml-auto min-h-11 rounded-md border-2 border-cream px-3 py-2 font-semibold text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
         <nav id="primary-navigation" class="order-4 w-full lg:order-2 lg:w-auto" aria-label="Navegación principal" data-i18n-attr="aria-label:common.primaryNav">
-          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-3 xl:gap-6">
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#preguntas-frecuentes" data-i18n="home.navFaq">Preguntas frecuentes</a></li>
-            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#contacto" data-i18n="home.navContact">Contacto</a></li>
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-2 xl:gap-5">
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#preguntas-frecuentes" data-i18n="home.navFaq">Preguntas frecuentes</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-semibold text-cream underline-offset-4 hover:text-gold hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold lg:focus:outline-offset-4" href="index.html#contacto" data-i18n="home.navContact">Contacto</a></li>
           </ul>
         </nav>
-        <button class="order-3 min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" lang="en" data-language-toggle aria-label="English" data-i18n-attr="aria-label:common.languageAction,lang:common.languageTargetLang"><span data-language-current>English</span></button>
+        <button class="order-3 min-h-11 rounded-md bg-cream px-4 py-2 font-bold text-charcoal focus:outline-2 focus:outline-offset-2 focus:outline-gold" type="button" lang="en" data-language-toggle aria-label="English" data-i18n-attr="aria-label:common.languageAction,lang:common.languageTargetLang"><span data-language-current>English</span></button>
       </div>
     </header>
 
     <main id="contenido">
-      <section id="inicio" class="relative isolate overflow-hidden bg-stone-50">
-        <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-20 md:grid-cols-2 lg:px-8 lg:py-28">
-          <div class="max-w-2xl">
-            <p class="mb-4 font-semibold uppercase tracking-wide text-orange-700" data-i18n="home.eyebrow">Brasaland · Desde Medellín, para compartir</p>
-            <h1 class="text-4xl font-extrabold tracking-tight text-stone-900 sm:text-5xl lg:text-6xl" data-i18n="home.heroTitle">El sabor de la brasa, con la calidez de siempre.</h1>
-            <p class="mt-6 max-w-xl text-lg leading-8 text-stone-600" data-i18n="home.heroText">Comida que sabe igual en Medellín o Miami, un servicio cálido y consistente, y una cocina que se mueve rápido.</p>
-            <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
-          </div>
-          <div class="flex justify-center md:justify-end">
-            <img class="h-48 w-48 sm:h-64 sm:w-64 lg:h-80 lg:w-80" src="assets/brasa-illustration.svg" width="320" height="320" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
+      <section id="inicio" class="relative isolate overflow-hidden bg-charcoal text-cream">
+        <div class="relative z-10 mx-auto max-w-7xl px-5 pb-0 pt-12 sm:px-6 sm:pt-16 lg:min-h-[680px] lg:px-8 lg:pt-20 lg:pb-[220px]">
+          <div class="relative z-10 max-w-[600px]">
+            <p class="mb-4 font-bold text-gold" data-i18n="home.eyebrow">Brasaland · Desde Medellín, para compartir</p>
+            <h1 class="text-[52px] font-extrabold leading-[0.95] tracking-tight text-cream sm:text-[60px] lg:text-[clamp(64px,7.4vw,96px)]" data-i18n="home.heroTitle">El sabor de la brasa, con la calidez de siempre.</h1>
+            <p class="mt-6 max-w-xl text-lg leading-8 text-cream sm:text-xl" data-i18n="home.heroText">Comida que sabe igual en Medellín o Miami, un servicio cálido y consistente, y una cocina que se mueve rápido.</p>
+            <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange px-7 py-3 text-lg font-bold text-charcoal hover:brightness-95 focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
           </div>
         </div>
+        <img class="hero-art" src="assets/hero-grill.svg" width="1280" height="680" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
       </section>
 
       <section id="historia" class="bg-white py-16 sm:py-20">
@@ -254,7 +254,7 @@
           <p class="mt-5 text-lg leading-8 text-stone-600" data-i18n="home.contactText">Desde Medellín hasta Florida, seguimos compartiendo el sabor de la brasa y un servicio cálido.</p>
           <p class="mt-6 font-semibold text-stone-900"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia</p>
           <p class="mt-2 font-semibold text-stone-900"><span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
-          <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
+          <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
         </div>
       </section>
     </main>
