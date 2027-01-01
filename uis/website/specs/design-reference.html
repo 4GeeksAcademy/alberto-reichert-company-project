@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brasaland redesign reference</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#1C1512}
+a{color:#FFF3DF}a:hover{color:#FFB627}
+.bl-menu{display:none}
+.bl-art{position:absolute;inset:0;width:100%;height:100%}
+.bl a:focus-visible,.bl summary:focus-visible,.bl button:focus-visible{outline:3px solid #FFB627;outline-offset:3px}
+.bl-light summary:focus-visible{outline-color:#9C3410}
+.bl-gold a:focus-visible{outline-color:#1C1512}
+@media (max-width:960px){
+.bl-nav{display:none!important}.bl-menu{display:block}
+.bl-hero{min-height:0!important}.bl-copy{padding-top:48px!important;padding-bottom:0!important}
+.bl-art{position:relative;inset:auto;height:340px;display:block}
+.bl-loc{min-height:620px!important}.bl-palm{display:none}.bl-mia{padding-top:56px!important}
+.bl-loc>div{padding-left:24px!important;padding-right:24px!important}
+}
+</style>
+</head>
+<body>
+<div class="bl" style="font-family: Figtree, system-ui, sans-serif; font-size: 18px; line-height: 1.6; color: #1C1512; background: #FFF3DF; overflow-x: hidden">
+
+<header style="background: #1C1512; position: relative; z-index: 2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; min-height: 44px; color: #FFF3DF; text-decoration: none; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 32px; line-height: 1">
+<svg width="26" height="34" viewBox="0 0 26 34" aria-hidden="true"><path d="M13 0C15 8 25 12 25 22C25 29 20 34 13 34C6 34 1 29 1 22C1 16 5 13 6 8C9 10 10 13 10 15C13 11 14 6 13 0Z" fill="#F26A1B"></path><path d="M14 15C15 20 19 21 19 26C19 30 16 32 13 32C10 32 7 30 7 26C7 23 9 22 10 19C12 20 12 21 12 22C14 20 14 18 14 15Z" fill="#FFB627"></path></svg>
+Brasaland</a>
+<nav class="bl-nav" aria-label="Main" style="display: flex; gap: 26px; font-size: 16px; font-weight: 600">
+<a href="#story" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">Our story</a>
+<a href="#why" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">Why Brasaland</a>
+<a href="#locations" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">Our locations</a>
+<a href="#points" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">Brasa Points</a>
+<a href="#faq" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">FAQ</a>
+<a href="#contact" style="color: #FFF3DF; text-decoration: none; padding: 10px 0">Contact</a>
+</nav>
+<div style="display: flex; gap: 10px; align-items: center">
+<button class="bl-menu" type="button" style="min-height: 44px; padding: 0 14px; background: transparent; color: #FFF3DF; border: 2px solid #FFF3DF; border-radius: 6px; font: 600 16px Figtree, sans-serif">Menu</button>
+<button type="button" lang="es" style="min-height: 44px; padding: 0 16px; background: #FFF3DF; color: #1C1512; border: 0; border-radius: 6px; font: 700 16px Figtree, sans-serif">Español</button>
+</div>
+</div>
+</header>
+
+<main>
+<section id="top" class="bl-hero" style="position: relative; background: #1C1512; color: #FFF3DF; min-height: 680px; overflow: hidden">
+<div class="bl-copy" style="position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 76px 24px 220px">
+<div style="max-width: 600px">
+<p style="margin: 0 0 16px; font-weight: 700; color: #FFB627">Proudly from Medellín</p>
+<h1 style="margin: 0; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(52px, 7.4vw, 96px); line-height: 0.95; text-wrap: balance">The flavor of the grill, with the same warmth as always.</h1>
+<p style="margin: 24px 0 32px; font-size: 20px; max-width: 440px">Enjoy the same food in Medellín or Miami, with warm, consistent service and a kitchen that moves quickly.</p>
+<a href="#points" style="display: inline-block; background: #F26A1B; color: #1C1512; text-decoration: none; font-weight: 700; font-size: 18px; padding: 15px 28px; border-radius: 6px">Join Brasa Points</a>
+</div>
+</div>
+<svg class="bl-art" viewBox="0 0 1280 680" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Flames rising through a grill over glowing coals">
+<defs>
+<radialGradient id="blGlow" cx="0.76" cy="0.9" r="0.62"><stop offset="0" stop-color="#B83A0C"></stop><stop offset="0.45" stop-color="#5A2010"></stop><stop offset="1" stop-color="#1C1512"></stop></radialGradient>
+<linearGradient id="blBed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E2A0A"></stop><stop offset="1" stop-color="#2A130C"></stop></linearGradient>
+</defs>
+<rect width="1280" height="680" fill="url(#blGlow)"></rect>
+<path d="M697.3 620C667.0 570.3 763.3 546.9 780.0 473.8C793.8 523.5 867.8 558.6 834.8 620ZM764.8 620C729.0 535.2 842.8 495.3 826.0 370.6C842.3 455.4 966.3 515.3 927.3 620ZM836.0 620C792.0 497.2 932.0 439.4 960.0 258.8C980.0 381.6 1084.0 468.3 1036.0 620ZM918.5 620C869.0 462.1 1026.5 387.8 1005.0 155.6C1027.5 313.5 1197.5 425.0 1143.5 620ZM1031.0 620C987.0 494.3 1127.0 435.1 1141.0 250.2C1161.0 375.9 1279.0 464.7 1231.0 620ZM1134.8 620C1099.0 529.4 1212.8 486.7 1192.0 353.4C1208.3 444.0 1336.3 508.0 1297.3 620ZM1216.0 620C1183.0 558.6 1288.0 529.7 1299.0 439.4C1314.0 500.8 1402.0 544.1 1366.0 620Z" fill="#A62C0B"></path>
+<path d="M665.0 620C640.8 562.2 717.8 535.0 706.0 450.0C717.0 507.8 801.4 548.6 775.0 620ZM735.0 620C706.4 521.4 797.4 475.0 820.0 330.0C833.0 428.6 896.2 498.2 865.0 620ZM810.0 620C774.8 477.2 886.8 410.0 866.0 200.0C882.0 342.8 1008.4 443.6 970.0 620ZM895.0 620C855.4 436.4 981.4 350.0 1011.0 80.0C1029.0 263.6 1118.2 393.2 1075.0 620ZM1005.0 620C969.8 473.8 1081.8 405.0 1075.0 190.0C1091.0 336.2 1203.4 439.4 1165.0 620ZM1105.0 620C1076.4 514.6 1167.4 465.0 1194.0 310.0C1207.0 415.4 1266.2 489.8 1235.0 620ZM1185.0 620C1158.6 548.6 1242.6 515.0 1237.0 410.0C1249.0 481.4 1333.8 531.8 1305.0 620Z" fill="#DB4A0F"></path>
+<path d="M682.4 620C665.0 577.2 720.4 557.1 711.6 494.2C719.6 537.0 780.6 567.2 761.6 620ZM755.2 620C734.6 547.0 800.1 512.7 816.8 405.4C826.2 478.4 871.3 529.9 848.8 620ZM834.4 620C809.1 514.3 889.7 464.6 874.2 309.2C885.8 414.9 977.2 489.5 949.6 620ZM922.2 620C893.7 484.1 984.4 420.2 1006.2 220.4C1019.2 356.3 1082.9 452.2 1051.8 620ZM1029.4 620C1004.1 511.8 1084.7 460.9 1079.6 301.8C1091.1 410.0 1172.2 486.4 1144.6 620ZM1125.2 620C1104.6 542.0 1170.1 505.3 1189.8 390.6C1199.1 468.6 1241.3 523.7 1218.8 620ZM1203.8 620C1184.8 567.2 1245.3 542.3 1241.1 464.6C1249.7 517.4 1310.9 554.7 1290.2 620Z" fill="#F57C1F"></path>
+<path d="M697.7 620C686.6 591.1 722.0 577.5 716.0 535.0C721.1 563.9 760.4 584.3 748.3 620ZM773.1 620C759.9 570.7 801.8 547.5 813.0 475.0C819.0 524.3 847.3 559.1 832.9 620ZM856.2 620C840.0 548.6 891.5 515.0 881.0 410.0C888.4 481.4 947.5 531.8 929.8 620ZM946.6 620C928.4 528.2 986.3 485.0 1001.0 350.0C1009.3 441.8 1049.3 506.6 1029.4 620ZM1051.2 620C1035.0 546.9 1086.5 512.5 1083.0 405.0C1090.4 478.1 1142.5 529.7 1124.8 620ZM1143.1 620C1129.9 567.3 1171.8 542.5 1185.0 465.0C1191.0 517.7 1217.3 554.9 1202.9 620ZM1220.4 620C1208.3 584.3 1246.9 567.5 1244.0 515.0C1249.5 550.7 1288.8 575.9 1275.6 620Z" fill="#FFB627"></path>
+<path d="M711.9 620C706.6 603.8 723.5 596.2 720.1 572.4C722.5 588.6 741.9 600.0 736.1 620ZM789.7 620C783.4 592.4 803.4 579.4 809.6 538.8C812.5 566.4 825.2 585.9 818.3 620ZM876.4 620C868.7 580.0 893.3 561.2 887.3 502.4C890.8 542.4 920.0 570.6 911.6 620ZM969.2 620C960.5 568.6 988.2 544.4 996.3 468.8C1000.2 520.2 1018.3 556.5 1008.8 620ZM1071.4 620C1063.7 579.1 1088.3 559.8 1086.2 499.6C1089.7 540.5 1115.0 569.4 1106.6 620ZM1159.7 620C1153.4 590.5 1173.4 576.6 1180.7 533.2C1183.6 562.7 1195.2 583.5 1188.3 620ZM1235.8 620C1230.0 600.0 1248.5 590.6 1246.8 561.2C1249.4 581.2 1268.5 595.3 1262.2 620Z" fill="#FFE9AE"></path>
+<path d="M964.9 396.1L968.2 402.8L964.9 409.6L961.5 402.8ZM1123.7 304.1L1126.3 309.1L1123.7 314.2L1121.2 309.1ZM1208.1 329.0L1209.6 332.0L1208.1 335.0L1206.6 332.0ZM1035.3 53.8L1038.2 59.6L1035.3 65.5L1032.3 59.6ZM955.8 322.2L958.8 328.2L955.8 334.1L952.8 328.2ZM796.5 415.4L800.7 423.9L796.5 432.3L792.3 423.9ZM1153.0 238.6L1156.3 245.2L1153.0 251.7L1149.7 245.2ZM1041.6 306.1L1045.6 314.1L1041.6 322.0L1037.7 314.1ZM941.1 304.3L945.4 312.9L941.1 321.6L936.7 312.9ZM1122.3 328.3L1126.2 336.2L1122.3 344.1L1118.3 336.2ZM1119.5 382.1L1121.3 385.6L1119.5 389.2L1117.7 385.6ZM1042.2 194.8L1046.5 203.4L1042.2 212.1L1037.8 203.4ZM864.2 330.7L866.7 335.6L864.2 340.5L861.8 335.6ZM1037.6 219.8L1039.2 223.0L1037.6 226.3L1036.0 223.0ZM1102.3 61.0L1105.2 66.7L1102.3 72.5L1099.5 66.7ZM837.0 53.8L839.1 57.9L837.0 62.0L835.0 57.9ZM1056.0 311.8L1060.0 319.8L1056.0 327.8L1052.0 319.8ZM886.6 56.9L889.3 62.2L886.6 67.6L883.9 62.2ZM818.5 390.9L822.5 399.0L818.5 407.0L814.5 399.0ZM1045.6 408.5L1050.0 417.4L1045.6 426.2L1041.2 417.4ZM1190.7 108.5L1194.4 115.9L1190.7 123.3L1187.0 115.9ZM1030.8 432.0L1033.0 436.5L1030.8 441.0L1028.5 436.5ZM1192.1 92.0L1196.5 100.9L1192.1 109.7L1187.7 100.9ZM983.8 234.8L985.4 238.0L983.8 241.2L982.2 238.0ZM898.8 234.6L902.6 242.1L898.8 249.6L895.1 242.1ZM1196.1 183.4L1199.2 189.7L1196.1 196.0L1192.9 189.7ZM1167.3 230.1L1171.7 239.0L1167.3 247.8L1162.8 239.0ZM1102.3 216.7L1105.3 222.7L1102.3 228.7L1099.3 222.7ZM953.8 163.2L955.4 166.4L953.8 169.6L952.2 166.4ZM1022.3 176.7L1025.0 182.0L1022.3 187.3L1019.7 182.0ZM1165.4 246.9L1169.6 255.2L1165.4 263.5L1161.2 255.2ZM850.0 126.5L854.0 134.3L850.0 142.1L846.1 134.3ZM914.4 267.4L917.2 273.0L914.4 278.5L911.7 273.0ZM1108.1 237.2L1110.6 242.1L1108.1 247.1L1105.7 242.1Z" fill="#FFB627"></path>
+<rect y="592" width="1280" height="88" fill="url(#blBed)"></rect>
+<path d="M-25.0 637.7L-49.1 624.1L-52.7 604.0L-29.4 590.0L-0.3 592.7L10.7 612.0L3.4 631.5ZM73.4 595.7L80.0 613.6L64.6 630.6L34.9 633.9L12.1 616.4L21.0 595.5L44.7 589.0ZM131.5 593.2L140.3 613.1L118.1 629.7L90.2 628.6L75.2 613.8L82.3 594.3L105.2 584.1ZM142.4 621.8L134.3 603.2L150.6 586.2L178.4 583.7L197.7 600.7L193.7 621.6L167.4 630.5ZM216.9 587.9L244.0 589.2L261.9 603.2L259.5 621.7L231.3 629.5L205.8 622.5L202.0 603.8ZM256.7 615.2L255.6 594.9L281.5 581.9L312.1 588.5L319.0 608.1L306.0 623.6L280.3 630.2ZM332.3 588.5L358.7 588.7L383.5 602.6L377.7 620.0L354.5 633.7L324.1 624.5L312.9 608.2ZM407.1 632.7L381.1 623.6L373.5 605.4L393.5 590.3L421.1 593.1L443.9 607.3L434.5 628.0ZM506.5 604.9L498.6 624.5L475.0 638.4L448.5 627.9L439.4 609.8L453.7 594.0L482.9 589.6ZM541.8 633.9L511.6 630.3L494.2 613.4L507.7 593.1L532.1 586.3L557.7 595.2L565.6 616.0ZM565.3 589.9L593.0 582.8L615.4 595.1L614.5 615.5L597.2 627.6L567.7 625.2L557.0 609.0ZM652.5 587.0L675.5 600.8L670.3 623.0L651.9 636.2L621.5 627.9L614.4 612.2L625.7 596.3ZM722.0 632.9L694.0 632.6L677.8 618.7L685.1 597.9L710.9 591.1L735.7 601.4L739.6 619.8ZM736.1 615.3L742.2 598.2L769.6 592.0L795.2 601.3L796.5 622.6L774.8 634.9L748.4 630.0ZM834.7 631.4L805.0 623.6L792.5 605.2L808.0 587.0L838.0 585.5L858.4 597.9L857.5 618.1ZM879.3 587.1L911.3 591.8L924.2 608.1L917.9 626.7L888.3 633.0L860.7 624.2L858.2 602.6ZM949.5 582.1L976.8 594.4L980.5 614.9L959.0 631.8L930.3 630.1L916.5 611.5L923.4 592.6ZM1033.9 590.7L1046.0 608.0L1029.7 625.0L1002.9 627.2L984.4 617.5L985.4 597.2L1003.3 587.4ZM1090.0 632.4L1064.6 635.0L1042.8 618.8L1050.7 599.1L1072.7 585.5L1099.8 595.5L1110.4 615.3ZM1164.9 612.5L1145.3 626.6L1117.5 627.9L1098.4 611.3L1108.9 589.8L1133.4 582.4L1158.1 592.0ZM1218.3 589.3L1226.6 610.2L1212.9 627.9L1181.7 630.8L1165.6 614.6L1169.3 595.6L1190.9 580.8ZM1276.7 592.5L1277.6 613.5L1259.2 629.1L1231.9 626.5L1216.6 612.5L1224.1 595.0L1248.4 587.6ZM1300.5 589.4L1328.6 592.1L1348.6 609.5L1338.2 629.7L1308.2 637.5L1286.3 623.4L1278.5 604.7ZM-25.5 643.3L-16.8 621.6L11.3 613.9L42.6 624.7L42.9 645.4L26.3 667.2L-7.0 665.3ZM82.3 611.8L109.8 626.9L117.0 650.1L93.4 670.7L59.2 665.6L37.3 648.0L52.2 624.9ZM170.5 618.9L193.1 638.1L182.2 662.9L147.8 672.1L120.0 660.0L114.3 634.6L136.6 615.0ZM230.6 615.8L257.9 625.3L260.9 647.7L244.1 666.2L206.9 666.4L185.8 643.9L198.1 621.5ZM258.9 643.0L273.1 619.9L304.9 616.5L329.6 628.7L333.7 654.4L307.5 667.3L273.1 664.7ZM380.4 662.3L347.0 662.9L328.5 639.8L343.0 618.0L373.8 612.6L399.0 623.1L405.1 645.7ZM475.1 654.2L442.4 664.2L413.0 658.1L403.7 635.5L419.3 614.1L454.9 614.0L480.9 631.0ZM537.5 616.7L550.9 640.6L536.3 660.4L506.9 671.8L475.2 655.7L477.0 631.8L503.2 613.2ZM546.0 632.6L576.4 613.6L608.9 617.5L628.7 638.5L611.8 662.3L582.1 671.6L552.3 656.2ZM627.5 655.3L619.7 628.6L647.2 612.2L683.0 617.5L698.2 639.1L682.1 660.7L651.2 664.2ZM763.6 656.7L737.3 668.5L706.1 660.7L693.0 641.1L707.5 620.1L742.2 616.7L768.7 631.0ZM837.5 632.3L835.5 654.2L806.2 666.2L771.3 661.1L763.1 641.2L778.4 621.7L809.3 614.1ZM916.0 644.7L896.7 668.0L862.7 665.9L841.0 653.2L839.5 628.9L867.7 612.1L901.8 620.3ZM932.6 615.6L964.3 617.8L981.4 641.1L962.3 665.3L929.9 668.7L902.4 651.6L901.0 630.0ZM976.1 648.9L983.6 624.5L1013.1 614.6L1042.8 617.5L1055.4 642.2L1039.9 659.9L1005.8 665.7ZM1056.9 654.9L1050.0 632.9L1077.4 613.8L1107.3 616.9L1129.8 639.9L1116.6 663.6L1082.4 668.1ZM1185.5 652.2L1157.0 660.6L1129.5 651.3L1120.0 628.9L1145.4 608.9L1179.8 610.6L1202.0 631.8ZM1196.9 628.1L1220.8 609.9L1254.9 617.9L1276.5 638.1L1260.9 658.5L1224.0 669.7L1195.3 652.5ZM1269.9 645.0L1273.8 620.0L1306.2 613.8L1335.9 618.2L1346.8 642.0L1326.1 664.9L1293.7 666.0ZM70.2 658.4L83.5 682.2L60.1 703.4L18.6 706.3L-8.5 689.6L-4.6 662.2L28.5 647.1ZM165.9 688.9L139.0 706.2L100.2 706.1L80.9 682.8L86.2 657.9L126.4 642.1L161.6 662.1ZM168.0 690.2L166.4 663.9L193.8 641.7L234.3 650.7L259.1 672.0L235.4 699.9L199.5 708.5ZM299.5 704.0L263.0 693.7L254.0 669.0L270.0 640.8L309.2 641.3L340.9 662.8L339.2 690.9ZM409.7 702.6L371.5 706.5L339.7 693.5L336.4 663.0L368.6 642.3L409.8 655.1L425.8 676.9ZM427.1 699.8L417.7 674.0L441.2 654.0L482.4 648.2L508.3 670.2L503.1 695.8L467.6 707.8ZM557.5 642.3L593.7 657.9L593.5 689.3L565.0 706.7L528.3 700.8L508.9 679.2L517.3 651.6ZM600.6 641.4L645.6 637.2L676.1 661.1L670.2 687.6L634.3 704.8L595.6 695.9L581.0 668.7ZM738.6 648.6L769.6 665.3L756.7 691.7L723.4 703.3L686.7 697.2L674.4 668.6L698.1 649.4ZM789.4 706.0L768.2 681.7L771.6 656.9L810.4 638.6L841.9 653.3L851.8 683.8L826.3 708.9ZM865.0 704.6L836.6 682.0L850.5 651.9L892.3 646.2L928.0 658.3L929.4 687.0L904.8 706.7ZM1013.9 694.1L980.2 711.7L941.3 696.0L930.8 668.2L960.0 641.8L999.4 645.7L1024.9 667.2ZM1103.6 698.2L1061.5 701.4L1027.4 689.2L1020.5 660.6L1053.5 644.8L1090.3 645.2L1119.9 668.8ZM1140.4 645.6L1181.9 650.1L1200.1 676.7L1186.4 703.9L1146.2 714.9L1109.5 693.7L1110.9 667.8ZM1256.2 644.2L1273.4 669.3L1269.7 693.8L1228.9 706.9L1196.7 691.2L1190.1 665.8L1211.8 643.6ZM1331.7 703.2L1291.5 703.8L1271.8 678.3L1286.7 653.2L1323.3 643.6L1361.8 659.8L1354.5 688.2Z" fill="#26140E"></path>
+<path d="M-22.8 622.1L-36.5 614.4L-38.5 603.0L-25.3 595.1L-8.9 596.7L-2.6 607.6L-6.7 618.6ZM62.0 596.8L65.7 606.9L57.0 616.5L40.2 618.4L27.3 608.5L32.3 596.7L45.7 593.0ZM119.9 594.8L125.0 606.1L112.4 615.4L96.6 614.8L88.1 606.5L92.1 595.4L105.1 589.6ZM152.7 610.5L148.1 600.0L157.3 590.4L173.1 588.9L184.0 598.6L181.7 610.4L166.8 615.4ZM222.9 592.2L238.2 592.9L248.3 600.8L247.0 611.3L231.0 615.7L216.6 611.7L214.4 601.1ZM270.2 606.7L269.6 595.2L284.3 587.8L301.6 591.6L305.5 602.7L298.2 611.5L283.6 615.2ZM407.4 618.4L392.7 613.3L388.5 603.0L399.8 594.5L415.4 596.1L428.3 604.1L423.0 615.8ZM491.3 603.4L486.8 614.5L473.4 622.3L458.4 616.4L453.3 606.2L461.4 597.2L477.9 594.7ZM-10.3 636.5L-5.4 624.2L10.5 619.8L28.2 625.9L28.4 637.7L19.0 650.0L0.1 648.9ZM81.3 620.5L96.9 629.0L100.9 642.2L87.5 653.8L68.2 650.9L55.8 641.0L64.2 627.9ZM161.7 624.4L174.5 635.2L168.4 649.3L148.9 654.5L133.2 647.6L129.9 633.3L142.6 622.2ZM229.4 621.2L244.9 626.5L246.6 639.2L237.1 649.7L216.0 649.8L204.1 637.1L211.0 624.4ZM275.4 637.6L283.5 624.5L301.5 622.5L315.5 629.5L317.8 644.0L303.0 651.3L283.5 649.9ZM375.6 646.4L356.7 646.8L346.2 633.7L354.4 621.4L371.9 618.3L386.1 624.2L389.6 637.0ZM459.7 642.9L441.2 648.6L424.5 645.1L419.2 632.3L428.1 620.2L448.2 620.1L462.9 629.7ZM527.2 622.6L534.7 636.2L526.5 647.4L509.8 653.8L491.9 644.7L492.9 631.2L507.7 620.6ZM54.3 662.3L61.8 675.8L48.6 687.8L25.1 689.4L9.7 680.0L11.9 664.4L30.7 655.9ZM146.8 679.4L131.6 689.2L109.6 689.1L98.7 675.9L101.7 661.9L124.4 652.9L144.4 664.2ZM184.8 678.3L183.9 663.4L199.4 650.8L222.3 655.9L236.4 668.0L223.0 683.8L202.6 688.7ZM297.5 685.3L276.9 679.5L271.8 665.5L280.8 649.5L303.0 649.8L321.0 662.0L320.0 677.9ZM397.1 686.7L375.5 688.9L357.5 681.6L355.6 664.3L373.9 652.6L397.2 659.9L406.3 672.2ZM443.4 685.6L438.0 671.0L451.4 659.7L474.7 656.4L489.3 668.9L486.4 683.4L466.3 690.1Z" fill="#5C2012"></path>
+<path d="M336.1 590.4L356.6 590.5L375.8 601.2L371.3 614.7L353.3 625.3L329.8 618.2L321.1 605.6ZM539.1 625.3L515.8 622.5L502.3 609.5L512.8 593.8L531.7 588.5L551.5 595.4L557.6 611.5ZM570.4 590.8L591.8 585.4L609.1 594.9L608.4 610.6L595.1 620.0L572.2 618.2L563.9 605.6ZM650.6 589.7L668.4 600.4L664.4 617.5L650.2 627.8L626.7 621.4L621.2 609.2L629.9 596.9ZM719.3 625.5L697.6 625.3L685.1 614.5L690.8 598.4L710.7 593.2L729.9 601.1L732.9 615.4ZM742.8 611.9L747.5 598.7L768.7 593.8L788.5 601.1L789.5 617.5L772.7 627.0L752.4 623.3ZM833.3 622.8L810.3 616.8L800.7 602.6L812.6 588.4L835.8 587.3L851.7 596.9L851.0 612.6ZM882.1 589.5L906.8 593.1L916.8 605.7L911.9 620.2L889.0 625.1L867.7 618.2L865.7 601.5ZM949.0 584.9L970.1 594.5L973.0 610.3L956.4 623.4L934.2 622.1L923.4 607.7L928.8 593.1ZM1028.8 591.6L1038.2 605.0L1025.5 618.1L1004.8 619.8L990.5 612.3L991.3 596.6L1005.1 589.0ZM1086.6 624.7L1067.0 626.7L1050.2 614.2L1056.2 599.0L1073.3 588.4L1094.2 596.1L1102.4 611.4ZM1157.4 608.2L1142.3 619.1L1120.8 620.1L1106.0 607.3L1114.1 590.6L1133.1 584.9L1152.2 592.4ZM1212.9 590.3L1219.3 606.4L1208.7 620.2L1184.6 622.4L1172.2 609.8L1175.0 595.1L1191.7 583.7ZM1270.1 593.0L1270.8 609.3L1256.5 621.3L1235.5 619.3L1223.6 608.5L1229.4 595.0L1248.2 589.3ZM1303.1 591.6L1324.8 593.7L1340.3 607.1L1332.2 622.8L1309.0 628.8L1292.1 617.9L1286.0 603.5ZM555.4 631.6L578.9 616.9L604.0 619.9L619.4 636.2L606.3 654.6L583.3 661.8L560.3 649.9ZM634.3 648.9L628.2 628.3L649.5 615.6L677.2 619.7L689.0 636.4L676.6 653.2L652.7 655.9ZM756.2 650.5L735.9 659.7L711.7 653.6L701.6 638.5L712.8 622.2L739.6 619.6L760.1 630.7ZM829.0 631.6L827.4 648.6L804.7 657.9L777.7 653.9L771.4 638.6L783.2 623.5L807.2 617.6ZM906.3 641.1L891.4 659.1L865.1 657.5L848.3 647.7L847.2 628.9L869.0 615.9L895.4 622.2ZM934.3 618.3L958.8 620.1L972.0 638.1L957.2 656.8L932.2 659.4L910.9 646.2L909.8 629.5ZM985.6 643.7L991.3 624.9L1014.2 617.2L1037.2 619.4L1046.9 638.5L1034.9 652.3L1008.5 656.7ZM1064.0 649.1L1058.7 632.1L1079.8 617.3L1102.9 619.7L1120.4 637.5L1110.2 655.8L1083.7 659.3ZM1179.6 645.5L1157.6 652.0L1136.3 644.8L1128.9 627.5L1148.5 612.0L1175.1 613.4L1192.4 629.8ZM1204.8 627.6L1223.4 613.5L1249.7 619.7L1266.4 635.3L1254.4 651.2L1225.9 659.8L1203.7 646.5ZM1278.4 640.3L1281.4 621.0L1306.5 616.1L1329.5 619.6L1337.9 638.0L1321.9 655.7L1296.8 656.5ZM556.0 647.0L583.9 659.1L583.8 683.4L561.8 696.8L533.3 692.3L518.4 675.6L524.9 654.3ZM607.0 645.4L641.9 642.2L665.4 660.7L660.9 681.1L633.1 694.4L603.2 687.5L591.8 666.5ZM734.9 651.5L758.8 664.4L748.8 684.8L723.1 693.8L694.7 689.1L685.1 667.0L703.5 652.1ZM793.9 696.1L777.5 677.3L780.2 658.1L810.2 644.0L834.5 655.3L842.2 679.0L822.5 698.4ZM870.4 695.4L848.5 677.9L859.2 654.6L891.5 650.2L919.2 659.5L920.2 681.7L901.2 697.0ZM1006.4 686.7L980.3 700.3L950.2 688.2L942.1 666.7L964.7 646.3L995.1 649.3L1014.9 665.9ZM1095.4 689.4L1062.9 691.8L1036.5 682.4L1031.2 660.2L1056.7 648.0L1085.2 648.3L1108.0 666.6ZM1143.2 650.1L1175.3 653.6L1189.5 674.2L1178.8 695.2L1147.7 703.7L1119.4 687.3L1120.4 667.3ZM1250.7 648.2L1264.0 667.6L1261.2 686.6L1229.6 696.6L1204.7 684.5L1199.5 664.8L1216.3 647.7ZM1328.1 693.9L1297.0 694.3L1281.8 674.7L1293.3 655.2L1321.6 647.8L1351.4 660.3L1345.8 682.3Z" fill="#B8380D"></path>
+<path d="M716.5 620.2L701.2 620.0L692.3 612.4L696.4 601.0L710.4 597.3L724.0 602.9L726.2 613.0ZM749.5 610.4L752.8 601.1L767.8 597.7L781.8 602.8L782.6 614.5L770.7 621.1L756.3 618.5ZM831.9 616.2L815.7 612.0L808.8 601.9L817.3 591.9L833.7 591.1L844.9 597.9L844.4 609.0ZM884.8 593.9L902.3 596.5L909.4 605.4L905.9 615.6L889.7 619.1L874.6 614.3L873.3 602.4ZM948.5 589.8L963.4 596.5L965.4 607.7L953.7 617.0L938.0 616.0L930.4 605.9L934.2 595.5ZM1023.7 594.5L1030.3 603.9L1021.4 613.3L1006.7 614.4L996.6 609.1L997.1 598.0L1007.0 592.6ZM1083.3 619.0L1069.4 620.4L1057.5 611.6L1061.8 600.8L1073.8 593.3L1088.7 598.8L1094.5 609.6ZM1150.0 605.9L1139.3 613.6L1124.1 614.3L1113.6 605.3L1119.4 593.5L1132.8 589.5L1146.3 594.7ZM1263.4 595.6L1263.9 607.1L1253.9 615.6L1239.0 614.2L1230.6 606.5L1234.7 596.9L1248.0 592.9ZM641.1 644.6L636.8 630.0L651.9 621.0L671.5 624.0L679.8 635.7L671.0 647.6L654.1 649.5ZM748.9 646.3L734.4 652.8L717.4 648.6L710.2 637.8L718.1 626.4L737.1 624.5L751.6 632.3ZM820.4 633.0L819.3 645.0L803.3 651.5L784.2 648.7L779.7 637.9L788.1 627.2L805.0 623.0ZM896.6 639.5L886.1 652.2L867.5 651.1L855.6 644.2L854.8 630.9L870.2 621.7L888.9 626.1ZM936.0 623.1L953.3 624.3L962.7 637.0L952.2 650.3L934.5 652.1L919.5 642.8L918.7 631.0ZM995.0 640.6L999.1 627.3L1015.3 621.8L1031.5 623.4L1038.4 636.9L1029.9 646.6L1011.3 649.8ZM1071.1 645.3L1067.3 633.3L1082.3 622.8L1098.6 624.5L1111.0 637.1L1103.8 650.1L1085.0 652.6ZM1173.7 640.8L1158.1 645.4L1143.1 640.4L1137.8 628.1L1151.7 617.2L1170.5 618.1L1182.7 629.7ZM1212.8 629.1L1225.9 619.2L1244.6 623.6L1256.4 634.6L1247.9 645.8L1227.7 651.9L1212.0 642.5ZM1287.0 637.6L1289.1 623.9L1306.8 620.5L1323.0 622.9L1329.0 635.9L1317.7 648.5L1300.0 649.1ZM613.5 651.4L638.1 649.1L654.7 662.2L651.5 676.7L631.9 686.1L610.7 681.2L602.7 666.4ZM731.1 656.4L748.0 665.5L741.0 680.0L722.8 686.4L702.7 683.0L695.9 667.4L708.9 656.9ZM798.4 688.2L786.8 674.9L788.7 661.3L809.9 651.3L827.1 659.4L832.5 676.1L818.6 689.8ZM875.9 688.1L860.3 675.7L867.9 659.2L890.8 656.1L910.3 662.7L911.1 678.4L897.6 689.2ZM998.9 681.4L980.4 691.0L959.1 682.4L953.4 667.2L969.3 652.8L990.9 654.9L1004.9 666.6ZM1087.3 682.5L1064.3 684.2L1045.6 677.6L1041.8 661.9L1059.9 653.3L1080.0 653.5L1096.2 666.4ZM1146.1 656.6L1168.8 659.1L1178.8 673.7L1171.3 688.5L1149.3 694.6L1129.2 682.9L1130.0 668.8ZM1245.2 654.1L1254.6 667.9L1252.6 681.3L1230.2 688.4L1212.6 679.8L1209.0 665.9L1220.9 653.8Z" fill="#F26A1B"></path>
+<path d="M713.1 614.7L705.7 614.6L701.4 610.9L703.4 605.4L710.1 603.6L716.7 606.3L717.7 611.2ZM830.2 609.2L822.4 607.2L819.1 602.3L823.2 597.5L831.1 597.1L836.5 600.4L836.3 605.7ZM888.3 600.7L896.7 602.0L900.1 606.3L898.4 611.2L890.6 612.9L883.3 610.5L882.7 604.8ZM947.8 597.1L955.0 600.3L956.0 605.7L950.3 610.2L942.7 609.8L939.1 604.9L940.9 599.9ZM1079.1 613.1L1072.4 613.8L1066.7 609.5L1068.7 604.3L1074.6 600.7L1081.7 603.3L1084.5 608.6ZM1140.7 604.3L1135.5 608.0L1128.2 608.4L1123.2 604.0L1125.9 598.3L1132.4 596.4L1138.9 598.9ZM739.6 642.4L732.7 645.5L724.4 643.5L721.0 638.3L724.8 632.8L734.0 631.9L741.0 635.6ZM938.1 630.2L946.5 630.8L951.0 637.0L946.0 643.4L937.4 644.3L930.1 639.8L929.8 634.1ZM1079.9 641.8L1078.1 636.0L1085.3 630.9L1093.2 631.8L1099.2 637.8L1095.7 644.1L1086.7 645.3ZM726.4 663.8L734.6 668.2L731.2 675.2L722.4 678.3L712.7 676.6L709.4 669.1L715.7 664.0ZM804.0 679.6L798.4 673.2L799.3 666.6L809.6 661.8L817.9 665.7L820.5 673.7L813.8 680.4ZM882.6 680.2L875.1 674.3L878.8 666.3L889.8 664.8L899.3 668.0L899.6 675.6L893.1 680.8ZM989.4 675.9L980.5 680.6L970.2 676.4L967.5 669.1L975.2 662.1L985.6 663.1L992.3 668.8ZM1077.1 675.2L1066.0 676.0L1057.0 672.8L1055.2 665.2L1063.9 661.0L1073.6 661.1L1081.4 667.4ZM1149.7 666.1L1160.7 667.2L1165.5 674.3L1161.8 681.4L1151.2 684.4L1141.5 678.8L1141.9 671.9Z" fill="#FFC34D"></path>
+<rect x="620" y="546" width="700" height="14" rx="7" fill="#0F0A08"></rect>
+<rect x="620" y="546" width="700" height="4" rx="2" fill="#F57C1F"></rect>
+<path d="M668 560V680M1228 560V680" stroke="#0F0A08" stroke-width="16"></path>
+<path d="M700 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM744 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM788 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM832 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM876 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM920 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM964 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1008 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1052 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1096 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1140 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1184 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1228 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0ZM1272 540a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#0F0A08"></path>
+<path d="M705 535a8 8 0 0 1 12 0M749 535a8 8 0 0 1 12 0M793 535a8 8 0 0 1 12 0M837 535a8 8 0 0 1 12 0M881 535a8 8 0 0 1 12 0M925 535a8 8 0 0 1 12 0M969 535a8 8 0 0 1 12 0M1013 535a8 8 0 0 1 12 0M1057 535a8 8 0 0 1 12 0M1101 535a8 8 0 0 1 12 0M1145 535a8 8 0 0 1 12 0M1189 535a8 8 0 0 1 12 0M1233 535a8 8 0 0 1 12 0M1277 535a8 8 0 0 1 12 0" fill="none" stroke="#FFB627" stroke-width="3" stroke-linecap="round"></path>
+</svg>
+</section>
+
+<section id="story" style="background: #F26A1B; color: #1C1512">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: center">
+<div>
+<h2 style="margin: 0 0 16px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">Our story</h2>
+<p style="margin: 0; font-size: 21px; max-width: 500px">Brasaland began in Medellín in 2008 as a family-run restaurant. Today, we have 14 company-owned restaurants across Colombia and Florida.</p>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 16px">
+<div style="display: flex; flex-direction: column-reverse; justify-content: flex-end"><dt style="font-weight: 700; font-size: 17px">year founded</dt><dd style="margin: 0; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: 0.95">2008</dd></div>
+<div style="display: flex; flex-direction: column-reverse; justify-content: flex-end"><dt style="font-weight: 700; font-size: 17px">restaurants</dt><dd style="margin: 0; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: 0.95">14</dd></div>
+<div style="display: flex; flex-direction: column-reverse; justify-content: flex-end"><dt style="font-weight: 700; font-size: 17px">countries</dt><dd style="margin: 0; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: 0.95">2</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="why" style="background: #FFF3DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="margin: 0 0 40px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">Why Brasaland</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px">
+<article>
+<svg viewBox="0 0 360 260" style="display: block; width: 100%; border-radius: 10px" role="img" aria-label="Two identical burgers, one in Medellín and one in Miami">
+<rect width="360" height="260" fill="#FFB627"></rect><rect y="196" width="360" height="64" fill="#9C3410"></rect>
+<g id="blBurger"><ellipse cx="96" cy="200" rx="76" ry="9" fill="#6E220A"></ellipse><path d="M36 116C36 78 62 62 96 62C130 62 156 78 156 116Z" fill="#E07B2A"></path><path d="M118 65C142 72 156 88 156 116H132C134 92 130 76 118 65Z" fill="#B9551A"></path><path d="M30 118H162L154 132L142 124L128 134L114 124L98 134L82 124L68 134L54 124L40 132Z" fill="#5E8C2E"></path><rect x="32" y="134" width="128" height="24" rx="12" fill="#3B1B10"></rect><path d="M40 158H152V170C152 184 144 192 132 192H60C48 192 40 184 40 170Z" fill="#E07B2A"></path><path d="M70 82l9-4M96 76l9 1M84 98l9-3" stroke="#FFE9AE" stroke-width="5" stroke-linecap="round"></path></g>
+<g transform="translate(168 0)"><ellipse cx="96" cy="200" rx="76" ry="9" fill="#6E220A"></ellipse><path d="M36 116C36 78 62 62 96 62C130 62 156 78 156 116Z" fill="#E07B2A"></path><path d="M118 65C142 72 156 88 156 116H132C134 92 130 76 118 65Z" fill="#B9551A"></path><path d="M30 118H162L154 132L142 124L128 134L114 124L98 134L82 124L68 134L54 124L40 132Z" fill="#5E8C2E"></path><rect x="32" y="134" width="128" height="24" rx="12" fill="#3B1B10"></rect><path d="M40 158H152V170C152 184 144 192 132 192H60C48 192 40 184 40 170Z" fill="#E07B2A"></path><path d="M70 82l9-4M96 76l9 1M84 98l9-3" stroke="#FFE9AE" stroke-width="5" stroke-linecap="round"></path></g>
+<g font-family="Figtree, sans-serif" font-weight="700" font-size="18" fill="#FFF3DF" text-anchor="middle"><text x="96" y="238">Medellín</text><text x="264" y="238">Miami</text></g>
+</svg>
+<h3 style="margin: 22px 0 8px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">The same flavor</h3>
+<p style="margin: 0">Food that tastes the same whether you order it in Medellín or in Miami.</p>
+</article>
+<article>
+<svg viewBox="0 0 360 260" style="display: block; width: 100%; border-radius: 10px" role="img" aria-label="An open restaurant door with warm light spilling out">
+<rect width="360" height="260" fill="#4A1A10"></rect><rect y="206" width="360" height="54" fill="#2B100A"></rect>
+<path d="M126 206H234L300 260H60Z" fill="#F57C1F"></path><rect x="118" y="40" width="124" height="166" fill="#9C3410"></rect><rect x="126" y="48" width="108" height="158" fill="#FFC34D"></rect>
+<path d="M234 48L284 30V224L234 206Z" fill="#B8380D"></path><path d="M244 62L274 52V112L244 114Z" fill="#FFC34D"></path><circle cx="244" cy="136" r="5" fill="#FFE9AE"></circle>
+<path d="M180 48V74" stroke="#4A1A10" stroke-width="3"></path><path d="M162 92C162 80 170 74 180 74C190 74 198 80 198 92Z" fill="#4A1A10"></path><path d="M126 166H206V174H126ZM138 174H146V206H138ZM188 174H196V206H188Z" fill="#9C3410"></path>
+<path d="M24 46H100M24 46V62C24 72 43 72 43 62C43 72 62 72 62 62C62 72 81 72 81 62C81 72 100 72 100 62V46" fill="#F26A1B"></path><rect x="30" y="92" width="62" height="66" fill="#FFB627"></rect><path d="M61 92V158M30 125H92" stroke="#4A1A10" stroke-width="5"></path>
+</svg>
+<h3 style="margin: 22px 0 8px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">A warm welcome</h3>
+<p style="margin: 0">Warm, consistent service every time you visit, in every restaurant.</p>
+</article>
+<article>
+<svg viewBox="0 0 360 260" style="display: block; width: 100%; border-radius: 10px" role="img" aria-label="A spatula flipping a patty over the fire">
+<rect width="360" height="260" fill="#F26A1B"></rect>
+<path d="M70 176C78 84 190 34 274 96" fill="none" stroke="#FFD27A" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 24"></path>
+<g transform="rotate(24 246 116)"><rect x="190" y="100" width="116" height="30" rx="15" fill="#3B1B10"></rect><path d="M206 108H288" stroke="#8A4526" stroke-width="5" stroke-linecap="round"></path></g>
+<path d="M0 260V226H360V260Z" fill="#1C1512"></path><path d="M0 222H360" stroke="#1C1512" stroke-width="10"></path>
+<path d="M196 218C186 196 204 188 202 170C218 182 226 200 218 218ZM236 218C226 186 250 176 246 150C268 170 278 198 264 218ZM286 218C280 200 294 192 292 178C306 190 312 206 304 218Z" fill="#FFC34D"></path>
+<path d="M18 128L116 182" stroke="#1C1512" stroke-width="14" stroke-linecap="round"></path><path d="M108 168L176 200L166 216L98 190Z" fill="#FFF3DF"></path><path d="M122 184L150 198M132 180L160 193" stroke="#F26A1B" stroke-width="4"></path>
+</svg>
+<h3 style="margin: 22px 0 8px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">A grill in motion</h3>
+<p style="margin: 0">A kitchen that moves quickly, without losing what makes the food good.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="locations" style="background: #1C1512; color: #FFF3DF">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr))">
+<article class="bl-loc" style="position: relative; min-height: 520px; overflow: hidden; background: #0C3A29">
+<svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMax slice" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+<defs><linearGradient id="blMed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A3326"></stop><stop offset="0.7" stop-color="#2C7A50"></stop></linearGradient></defs>
+<rect width="640" height="520" fill="url(#blMed)"></rect><circle cx="452" cy="322" r="58" fill="#FFB627"></circle>
+<path d="M0 340C90 290 150 262 230 300C310 250 380 300 430 330C500 290 570 270 640 310V520H0Z" fill="#17573C"></path>
+<path d="M0 404C80 350 170 340 250 384C340 340 440 366 500 396C560 370 610 366 640 376V520H0Z" fill="#0E402C"></path>
+<path d="M0 520V470L0.0 426.4L37.2 426.4L37.2 435.3L81.7 435.3L81.7 441.2L127.5 441.2L127.5 428.0L186.8 428.0L186.8 436.3L243.7 436.3L243.7 444.2L287.6 444.2L287.6 436.0L338.9 436.0L338.9 449.6L382.7 449.6L382.7 411.2L438.0 411.2L438.0 437.2L487.5 437.2L487.5 428.9L545.1 428.9L545.1 434.3L584.5 434.3L584.5 439.9L639.1 439.9L639.1 424.4L680.3 424.4L640 520Z" fill="#06211A"></path><path d="M8.0 440.4h6v9h-6ZM23.0 440.4h6v9h-6ZM23.0 464.4h6v9h-6ZM23.0 488.4h6v9h-6ZM45.2 449.3h6v9h-6ZM60.2 449.3h6v9h-6ZM45.2 473.3h6v9h-6ZM60.2 497.3h6v9h-6ZM89.7 455.2h6v9h-6ZM89.7 479.2h6v9h-6ZM150.5 466.0h6v9h-6ZM135.5 490.0h6v9h-6ZM194.8 450.3h6v9h-6ZM209.8 450.3h6v9h-6ZM224.8 450.3h6v9h-6ZM224.8 474.3h6v9h-6ZM209.8 498.3h6v9h-6ZM224.8 498.3h6v9h-6ZM251.7 458.2h6v9h-6ZM266.7 458.2h6v9h-6ZM266.7 482.2h6v9h-6ZM325.6 450.0h6v9h-6ZM295.6 474.0h6v9h-6ZM310.6 474.0h6v9h-6ZM325.6 474.0h6v9h-6ZM295.6 498.0h6v9h-6ZM325.6 498.0h6v9h-6ZM346.9 463.6h6v9h-6ZM361.9 463.6h6v9h-6ZM361.9 487.6h6v9h-6ZM390.7 425.2h6v9h-6ZM405.7 425.2h6v9h-6ZM420.7 425.2h6v9h-6ZM420.7 449.2h6v9h-6ZM390.7 473.2h6v9h-6ZM390.7 497.2h6v9h-6ZM405.7 497.2h6v9h-6ZM461.0 451.2h6v9h-6ZM476.0 475.2h6v9h-6ZM446.0 499.2h6v9h-6ZM461.0 499.2h6v9h-6ZM495.5 442.9h6v9h-6ZM510.5 442.9h6v9h-6ZM525.5 442.9h6v9h-6ZM495.5 466.9h6v9h-6ZM525.5 466.9h6v9h-6ZM510.5 490.9h6v9h-6ZM553.1 448.3h6v9h-6ZM568.1 448.3h6v9h-6ZM568.1 472.3h6v9h-6ZM568.1 496.3h6v9h-6ZM592.5 453.9h6v9h-6ZM607.5 453.9h6v9h-6ZM592.5 477.9h6v9h-6ZM607.5 477.9h6v9h-6ZM622.5 477.9h6v9h-6ZM647.1 438.4h6v9h-6ZM662.1 438.4h6v9h-6ZM662.1 462.4h6v9h-6ZM647.1 486.4h6v9h-6ZM662.1 486.4h6v9h-6Z" fill="#FFC34D"></path>
+</svg>
+<div style="position: relative; padding: 72px 40px 0; max-width: 480px; margin-left: auto; margin-right: auto">
+<h2 style="margin: 0 0 30px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">Our locations</h2>
+<h3 style="margin: 0 0 8px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 36px; line-height: 1; color: #FFC34D">Medellín, Colombia</h3>
+<p style="margin: 0">Our headquarters, and the city where Brasaland began.</p>
+</div>
+</article>
+<article class="bl-loc" style="position: relative; min-height: 520px; overflow: hidden; background: #FFB627; color: #1C1512">
+<svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMax slice" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+<defs><linearGradient id="blMia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC34D"></stop><stop offset="0.75" stop-color="#F57C1F"></stop></linearGradient></defs>
+<rect width="640" height="520" fill="url(#blMia)"></rect><circle cx="300" cy="392" r="84" fill="#FFF3DF"></circle>
+<rect y="392" width="640" height="128" fill="#0F6B66"></rect><path d="M232 410H368M250 430H350M272 450H328" stroke="#FFD27A" stroke-width="8" stroke-linecap="round"></path>
+<path d="M0 480C140 452 300 470 420 486C520 496 590 486 640 474V520H0Z" fill="#5A2010"></path>
+<g class="bl-palm"><path d="M512 490C506 400 516 320 540 252L552 256C532 322 526 400 532 490Z" fill="#2B120C"></path>
+<path d="M546 254C516 214 462 214 436 250C474 236 512 240 546 254ZM546 254C540 206 500 176 462 182C500 196 526 222 546 254ZM546 254C556 208 594 182 630 190C596 202 568 226 546 254ZM546 254C580 222 626 228 646 262C612 244 578 244 546 254ZM546 254C512 256 484 286 484 320C502 288 522 268 546 254ZM546 254C580 260 604 290 602 324C588 292 570 270 546 254Z" fill="#2B120C"></path></g>
+</svg>
+<div class="bl-mia" style="position: relative; padding: 158px 40px 0; max-width: 480px; margin: 0 auto">
+<h3 style="margin: 0 0 8px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 36px; line-height: 1">Miami, Florida</h3>
+<p style="margin: 0; max-width: 300px">Our office in the United States, coordinating our Florida restaurants.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="points" style="background: #0E4A35; color: #FFF3DF; overflow: hidden">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px; align-items: center">
+<div>
+<h2 style="margin: 0 0 16px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(64px, 8vw, 104px); line-height: 0.92">Brasa Points</h2>
+<p style="margin: 0 0 30px; font-size: 21px; max-width: 460px">Our loyalty program. Sign up online and tell us how you would like to hear from us.</p>
+<a href="#points" style="display: inline-block; background: #F26A1B; color: #1C1512; text-decoration: none; font-weight: 700; padding: 15px 28px; border-radius: 6px">Join Brasa Points</a>
+</div>
+<svg viewBox="0 0 520 340" style="display: block; width: 100%" role="img" aria-label="Brasa Points card">
+<g transform="rotate(-7 260 170)"><rect x="66" y="56" width="400" height="244" rx="18" fill="#06211A"></rect><rect x="52" y="40" width="400" height="244" rx="18" fill="#F26A1B"></rect>
+<path d="M52 212C130 180 190 240 270 214C340 190 400 226 452 204V266C452 276 444 284 434 284H70C60 284 52 276 52 266Z" fill="#1C1512"></path>
+<path d="M376 74C384 106 424 122 424 162C424 190 404 208 376 208C348 208 328 190 328 162C328 138 344 126 348 106C360 114 364 126 364 134C376 118 380 98 376 74Z" fill="#1C1512"></path><path d="M380 134C384 154 400 158 400 178C400 194 388 202 376 202C364 202 352 194 352 178C352 166 360 162 364 150C372 154 372 158 372 162C380 154 380 146 380 134Z" fill="#FFC34D"></path>
+<text x="82" y="116" font-family="'Big Shoulders Display', Impact, sans-serif" font-weight="800" font-size="54" fill="#1C1512">Brasa</text><text x="82" y="166" font-family="'Big Shoulders Display', Impact, sans-serif" font-weight="800" font-size="54" fill="#1C1512">Points</text></g>
+</svg>
+</div>
+</section>
+
+<section id="faq" class="bl-light" style="background: #FFF3DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 44px 48px">
+<h2 style="margin: 0; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">Frequently asked questions</h2>
+<div><h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.3; color: #9C3410">What is Brasaland?</h3><p style="margin: 0">Brasaland is a grilled-food restaurant chain founded in Medellín in 2008. It keeps consistent grilled flavor, warm service, and a fast-moving kitchen.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.3; color: #9C3410">Where does Brasaland operate?</h3><p style="margin: 0">Brasaland operates in Colombia and Florida, United States. Its headquarters is in Medellín, and its Miami office coordinates the Florida restaurants.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.3; color: #9C3410">How many restaurants does Brasaland have?</h3><p style="margin: 0">Brasaland has 14 company-owned restaurants operating in Colombia and Florida.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.3; color: #9C3410">What is Brasa Points?</h3><p style="margin: 0">Brasa Points is Brasaland's loyalty program. It lets customers register and receive information based on their preferences.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 21px; line-height: 1.3; color: #9C3410">How can I join Brasa Points?</h3><p style="margin: 0">Open the Brasa Points form from this page and complete your details. The form also lets you choose which news and updates you would like to receive.</p></div>
+</div>
+</section>
+</main>
+
+<footer id="contact" style="background: #1C1512; color: #FFF3DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px">
+<h2 style="margin: 0 0 32px; font-family: 'Big Shoulders Display', Impact, sans-serif; font-weight: 800; font-size: clamp(48px, 6vw, 76px); line-height: 1">Brasaland, close to you</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 72px">
+<p style="margin: 0"><strong style="color: #FFB627">Medellín, Colombia</strong><br>Headquarters</p>
+<p style="margin: 0"><strong style="color: #FFB627">Miami, Florida</strong><br>United States office</p>
+</div>
+<p style="margin: 56px 0 0; font-size: 15px">© Brasaland</p>
+</div>
+</footer>
+</div>
+</body>
+</html>
