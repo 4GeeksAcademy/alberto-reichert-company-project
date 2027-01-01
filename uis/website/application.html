@@ -3,11 +3,71 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Regístrate en Brasa Points y cuéntanos cómo prefieres recibir novedades de Brasaland." data-i18n-attr="content:form.metaDescription">
-    <title data-i18n="form.title">Únete a Brasa Points | Brasaland</title>
+    <link rel="icon" type="image/svg+xml" href="assets/brasa-illustration.svg">
+    <meta name="description" content="Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades." data-i18n-attr="content:form.metaDescription">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Únete a Brasa Points | Programa de lealtad de Brasaland" data-i18n-attr="content:form.ogTitle">
+    <meta property="og:description" content="Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades." data-i18n-attr="content:form.ogDescription">
+    <meta property="og:locale" content="es_CO" data-i18n-attr="content:form.ogLocale">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Únete a Brasa Points | Programa de lealtad de Brasaland" data-i18n-attr="content:form.twitterTitle">
+    <meta name="twitter:description" content="Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades." data-i18n-attr="content:form.twitterDescription">
+    <title data-i18n="form.title">Únete a Brasa Points | Programa de lealtad de Brasaland</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="i18n.js" defer></script>
     <script src="validation.js" defer></script>
+    <script type="application/ld+json" id="application-schema">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "./#organization",
+            "name": "Brasaland"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "./#website",
+            "name": "Brasaland",
+            "inLanguage": ["es", "en"],
+            "publisher": {
+              "@id": "./#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "./application.html#webpage",
+            "name": "Únete a Brasa Points | Programa de lealtad de Brasaland",
+            "description": "Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades.",
+            "inLanguage": "es",
+            "isPartOf": {
+              "@id": "./#website"
+            },
+            "breadcrumb": {
+              "@id": "./application.html#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "./application.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "./"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Únete a Brasa Points",
+                "item": "./application.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-stone-50 text-stone-900">
     <a class="sr-only rounded-md bg-stone-50 px-4 py-3 text-stone-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>

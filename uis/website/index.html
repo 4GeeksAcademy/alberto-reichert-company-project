@@ -3,32 +3,63 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Brasaland: comida a la brasa, servicio cálido y consistente, y una cocina que se mueve rápido. Conoce nuestra historia y Brasa Points." data-i18n-attr="content:home.metaDescription">
+    <link rel="icon" type="image/svg+xml" href="assets/brasa-illustration.svg">
+    <meta name="description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.metaDescription">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Brasaland | Sabor que nos une" data-i18n-attr="content:home.title">
-    <meta property="og:description" content="Conoce Brasaland: nacimos en Medellín y compartimos nuestra cocina entre Colombia y Florida." data-i18n-attr="content:home.ogDescription">
+    <meta property="og:title" content="Brasaland | Restaurantes a la brasa en Colombia y Florida" data-i18n-attr="content:home.ogTitle">
+    <meta property="og:description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.ogDescription">
     <meta property="og:locale" content="es_CO" data-i18n-attr="content:home.ogLocale">
-    <title data-i18n="home.title">Brasaland | Sabor que nos une</title>
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Brasaland | Restaurantes a la brasa en Colombia y Florida" data-i18n-attr="content:home.twitterTitle">
+    <meta name="twitter:description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.twitterDescription">
+    <title data-i18n="home.title">Brasaland | Restaurantes a la brasa en Colombia y Florida</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="i18n.js" defer></script>
-    <script type="application/ld+json" id="organization-schema">
+    <script type="application/ld+json" id="website-schema">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Brasaland",
-        "description": "Cadena de restaurantes de comida a la brasa fundada en Medellín en 2008, con 14 restaurantes propios en Colombia y Florida.",
-        "foundingDate": "2008",
-        "address": [
+        "@graph": [
           {
-            "@type": "PostalAddress",
-            "addressLocality": "Medellín",
-            "addressCountry": "CO"
+            "@type": "Organization",
+            "@id": "./#organization",
+            "name": "Brasaland",
+            "description": "Cadena de restaurantes de comida a la brasa fundada en Medellín en 2008, con 14 restaurantes propios en Colombia y Florida.",
+            "foundingDate": "2008",
+            "address": [
+              {
+                "@type": "PostalAddress",
+                "addressLocality": "Medellín",
+                "addressCountry": "CO"
+              },
+              {
+                "@type": "PostalAddress",
+                "addressLocality": "Miami",
+                "addressRegion": "Florida",
+                "addressCountry": "US"
+              }
+            ]
           },
           {
-            "@type": "PostalAddress",
-            "addressLocality": "Miami",
-            "addressRegion": "Florida",
-            "addressCountry": "US"
+            "@type": "WebSite",
+            "@id": "./#website",
+            "name": "Brasaland",
+            "inLanguage": ["es", "en"],
+            "publisher": {
+              "@id": "./#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "./#webpage",
+            "name": "Brasaland | Restaurantes a la brasa en Colombia y Florida",
+            "description": "Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points.",
+            "inLanguage": "es",
+            "isPartOf": {
+              "@id": "./#website"
+            },
+            "about": {
+              "@id": "./#organization"
+            }
           }
         ]
       }
@@ -68,7 +99,7 @@
             <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
           </div>
           <div class="flex justify-center md:justify-end">
-            <img class="h-48 w-48 sm:h-64 sm:w-64 lg:h-80 lg:w-80" src="assets/brasa-illustration.svg" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
+            <img class="h-48 w-48 sm:h-64 sm:w-64 lg:h-80 lg:w-80" src="assets/brasa-illustration.svg" width="320" height="320" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
           </div>
         </div>
       </section>

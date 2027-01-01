@@ -7,9 +7,12 @@ const translations = {
       note: 'Nota:', required: '(obligatorio)', optional: '(opcional)'
     },
     home: {
-      title: 'Brasaland | Sabor que nos une', metaDescription: 'Brasaland: comida a la brasa, servicio cálido y consistente, y una cocina que se mueve rápido. Conoce nuestra historia y Brasa Points.',
+      title: 'Brasaland | Restaurantes a la brasa en Colombia y Florida', metaDescription: 'Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points.',
+      ogTitle: 'Brasaland | Restaurantes a la brasa en Colombia y Florida',
+      ogDescription: 'Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points.',
       ogLocale: 'es_CO',
-      ogDescription: 'Conoce Brasaland: nacimos en Medellín y compartimos nuestra cocina entre Colombia y Florida.',
+      twitterTitle: 'Brasaland | Restaurantes a la brasa en Colombia y Florida',
+      twitterDescription: 'Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points.',
       navHistory: 'Nuestra historia', navWhy: 'Por qué Brasaland', navLocations: 'Dónde estamos', navPoints: 'Brasa Points',
       eyebrow: 'Brasaland · Desde Medellín, para compartir', heroTitle: 'El sabor de la brasa, con la calidez de siempre.',
       heroText: 'Comida que sabe igual en Medellín o Miami, un servicio cálido y consistente, y una cocina que se mueve rápido.',
@@ -29,7 +32,12 @@ const translations = {
       footerLine: 'Brasaland · Medellín y Florida'
     },
     form: {
-      title: 'Únete a Brasa Points | Brasaland', metaDescription: 'Regístrate en Brasa Points y cuéntanos cómo prefieres recibir novedades de Brasaland.',
+      title: 'Únete a Brasa Points | Programa de lealtad de Brasaland', metaDescription: 'Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades.',
+      ogTitle: 'Únete a Brasa Points | Programa de lealtad de Brasaland',
+      ogDescription: 'Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades.',
+      ogLocale: 'es_CO',
+      twitterTitle: 'Únete a Brasa Points | Programa de lealtad de Brasaland',
+      twitterDescription: 'Regístrate en Brasa Points, el programa de lealtad de Brasaland. Completa el formulario en línea y cuéntanos cómo prefieres recibir nuestras novedades.',
       heading: 'Únete a Brasa Points', intro: 'Completa tus datos para registrarte en nuestro programa de fidelización y cuéntanos qué información te interesa recibir.',
       requiredNote: 'Los campos marcados como obligatorios deben completarse para enviar el formulario.',
       personalSection: 'Datos personales', contactSection: 'Contacto y ubicación', experienceSection: 'Tu experiencia Brasaland',
@@ -76,9 +84,12 @@ const translations = {
       note: 'Note:', required: '(required)', optional: '(optional)'
     },
     home: {
-      title: 'Brasaland | A flavor that brings us together', metaDescription: 'Brasaland brings together grilled food, warm and consistent service, and a fast-moving kitchen. Discover our story and Brasa Points.',
+      title: 'Brasaland | Grill Restaurants in Colombia and Florida', metaDescription: 'Grill restaurants born in Medellín in 2008. Discover our story, where to find us in Colombia and Florida, and how to join Brasa Points, our loyalty program.',
+      ogTitle: 'Brasaland | Grill Restaurants in Colombia and Florida',
+      ogDescription: 'Grill restaurants born in Medellín in 2008. Discover our story, where to find us in Colombia and Florida, and how to join Brasa Points, our loyalty program.',
       ogLocale: 'en_US',
-      ogDescription: 'Get to know Brasaland: founded in Medellín, we bring our food to Colombia and Florida.',
+      twitterTitle: 'Brasaland | Grill Restaurants in Colombia and Florida',
+      twitterDescription: 'Grill restaurants born in Medellín in 2008. Discover our story, where to find us in Colombia and Florida, and how to join Brasa Points, our loyalty program.',
       navHistory: 'Our story', navWhy: 'Why Brasaland', navLocations: 'Our locations', navPoints: 'Brasa Points',
       eyebrow: 'Brasaland · Proudly from Medellín', heroTitle: 'The flavor of the grill, with the same warmth as always.',
       heroText: 'Enjoy the same food in Medellín or Miami, with warm, consistent service and a kitchen that moves quickly.',
@@ -98,7 +109,12 @@ const translations = {
       footerLine: 'Brasaland · Medellín and Florida'
     },
     form: {
-      title: 'Join Brasa Points | Brasaland', metaDescription: 'Sign up for Brasa Points and tell us what Brasaland updates you would like to receive.',
+      title: 'Join Brasa Points Today | Brasaland Loyalty Program', metaDescription: 'Sign up for Brasa Points, the Brasaland loyalty program. Fill in the short online form and tell us how you would like to receive our latest news and updates.',
+      ogTitle: 'Join Brasa Points Today | Brasaland Loyalty Program',
+      ogDescription: 'Sign up for Brasa Points, the Brasaland loyalty program. Fill in the short online form and tell us how you would like to receive our latest news and updates.',
+      ogLocale: 'en_US',
+      twitterTitle: 'Join Brasa Points Today | Brasaland Loyalty Program',
+      twitterDescription: 'Sign up for Brasa Points, the Brasaland loyalty program. Fill in the short online form and tell us how you would like to receive our latest news and updates.',
       heading: 'Join Brasa Points', intro: 'Share a few details to sign up for our loyalty program, then tell us what updates you would like to hear about.',
       requiredNote: 'Complete all fields marked required before submitting the form.',
       personalSection: 'About you', contactSection: 'Contact and location', experienceSection: 'Your Brasaland experience',
