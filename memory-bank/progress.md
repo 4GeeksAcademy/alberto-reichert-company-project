@@ -21,6 +21,7 @@ Current milestone state, what has been delivered, and what comes next.
 | Part 6b | Persistent error fix, autocomplete attributes, focus indicators, ARIA improvements (validation.js + i18n.js) |
 | Part 6c | Chromium `<input type="date">` Tab trapping — removed `keydown` intercept; relies on native blur (Tab x3 or click away) + `validity.badInput` check in `validateBirthDate()` |
 | Part 7a | Added `uis/website/README.md` with stack/files, local run instructions, Codespaces port visibility, form-spec context, and known limits |
+| Design Phase 1 | Replaced the Tailwind Play CDN with a pinned Tailwind CSS v4.3.5 CLI build, included generated `assets/site.css`, and documented clean install/build/watch/run commands. Clean-install build passed; baseline and final screenshots matched across 32 page/locale/width and form-state images; axe, overflow, console, navigation/form, and JSON-LD checks passed. Evidence: `/workspaces/brasaland-check/`. |
 | SEO phases 1–3 | Approved SEO spec; added bilingual metadata, JSON-LD, favicon, and a visible bilingual FAQ with FAQPage schema |
 | Navigation | Added a shared responsive bilingual header, keyboard-accessible mobile menu, and navigation specification |
 

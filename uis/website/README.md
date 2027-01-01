@@ -7,15 +7,18 @@ A bilingual (Spanish/English) public website with a landing page and Brasa Point
 ## Stack
 
 - Semantic HTML5
-- Tailwind CSS v4 via the Play CDN
-- Plain JavaScript; no framework or build step
+- Tailwind CSS v4 compiled locally with the CLI
+- Plain JavaScript; no framework
 
 ## Files
 
 - `index.html` — landing page
 - `application.html` — Brasa Points registration form
+- `src.css` — Tailwind CSS entry point and explicit source files
+- `assets/site.css` — committed, generated stylesheet
 - `i18n.js` — Spanish/English translations and language switching
 - `validation.js` — client-side form validation
+- `package.json` and `package-lock.json` — pinned CLI build dependencies
 - `assets/` — website images and other static assets
 - `specs/form-spec.md` — form field and validation specification
 
@@ -23,13 +26,22 @@ The form fields are a team design decision: [`BRIEFING.md`](../../BRIEFING.md) d
 
 ## Run the website
 
-From the repository root, run:
+From the repository root, install the pinned dependencies and build the stylesheet:
+
+```bash
+npm ci --prefix uis/website
+npm run build --prefix uis/website
+```
+
+Then run the static server:
 
 ```bash
 npx --yes http-server uis/website -p 8080 -c-1
 ```
 
 Open `http://localhost:8080` for the landing page or `http://localhost:8080/application.html` for the registration form.
+
+For iterative CSS development, run `npm run watch --prefix uis/website` in a second terminal. Rebuild `assets/site.css` after changing the CSS, HTML, or scanned JavaScript before serving the site.
 
 ### Open in GitHub Codespaces
 
@@ -41,5 +53,4 @@ Open `http://localhost:8080` for the landing page or `http://localhost:8080/appl
 ## Known limits
 
 - The form is front-end only; no data is sent or saved to a backend.
-- The Tailwind Play CDN is intended for development only, not production deployment.
 - Spanish and English share one URL; the selected language is handled in the browser rather than by separate localized routes.

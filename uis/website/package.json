@@ -1,0 +1,12 @@
+{
+  "name": "brasaland-website",
+  "private": true,
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src.css -o ./assets/site.css --minify",
+    "watch": "npx @tailwindcss/cli -i ./src.css -o ./assets/site.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}
