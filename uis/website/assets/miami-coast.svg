@@ -1,0 +1,8 @@
+<svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="blMia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC34D"></stop><stop offset="0.75" stop-color="#F57C1F"></stop></linearGradient></defs>
+<rect width="640" height="520" fill="url(#blMia)"></rect><circle cx="300" cy="392" r="84" fill="#FFF3DF"></circle>
+<rect y="392" width="640" height="128" fill="#0F6B66"></rect><path d="M232 410H368M250 430H350M272 450H328" stroke="#FFD27A" stroke-width="8" stroke-linecap="round"></path>
+<path d="M0 480C140 452 300 470 420 486C520 496 590 486 640 474V520H0Z" fill="#5A2010"></path>
+<g class="bl-palm"><path d="M512 490C506 400 516 320 540 252L552 256C532 322 526 400 532 490Z" fill="#2B120C"></path>
+<path d="M546 254C516 214 462 214 436 250C474 236 512 240 546 254ZM546 254C540 206 500 176 462 182C500 196 526 222 546 254ZM546 254C556 208 594 182 630 190C596 202 568 226 546 254ZM546 254C580 222 626 228 646 262C612 244 578 244 546 254ZM546 254C512 256 484 286 484 320C502 288 522 268 546 254ZM546 254C580 260 604 290 602 324C588 292 570 270 546 254Z" fill="#2B120C"></path></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="blMia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC34D"></stop><stop offset="0.75" stop-color="#F57C1F"></stop></linearGradient></defs>
+<rect width="640" height="520" fill="url(#blMia)"></rect><circle cx="300" cy="392" r="84" fill="#FFF3DF"></circle>
+<rect y="392" width="640" height="128" fill="#0F6B66"></rect><path d="M232 410H368M250 430H350M272 450H328" stroke="#FFD27A" stroke-width="8" stroke-linecap="round"></path>
+<path d="M0 480C140 452 300 470 420 486C520 496 590 486 640 474V520H0Z" fill="#5A2010"></path>
+
+</svg>

@@ -110,8 +110,8 @@ The hero flame/grill, open restaurant door, spatula/grill, Medellín landscape, 
 
 ### Copy, keys, IDs, metadata, structured data
 
-- Keep every current ES and EN user-visible string in `i18n.js`, including page copy, CTA labels, navigation labels, form hints/options, validation text, title/description/OG/Twitter text, and success/error copy.
-- Keep all existing translation keys and current `data-i18n` / `data-i18n-attr` bindings. New metric labels may add keys; do not rename or remove existing keys.
+- Keep current ES and EN user-visible strings in `i18n.js`, including page copy, CTA labels, navigation labels, form hints/options, validation text, title/description/OG/Twitter text, and success/error copy, except for content explicitly removed by approved changes.
+- Keep current translation keys and `data-i18n` / `data-i18n-attr` bindings, except for keys belonging to explicitly removed content. New metric labels may add keys; do not rename or remove remaining keys.
 - Keep the existing landing-page section IDs exactly: `inicio`, `historia`, `por-que`, `ubicaciones`, `brasa-points`, `preguntas-frecuentes`, and `contacto`; keep `contenido` as the main-content target. Keep current form element IDs/names and existing JSON-LD script IDs.
 - Keep all current metadata values and JSON-LD byte-for-byte unchanged, including the complete `@graph`, organization facts, relative `@id`s, FAQ questions and answers, and breadcrumb. Visual implementation must not alter SEO metadata or schema.
 - The reference uses alternative sample wording and different IDs. Do not copy its wording over site copy; do not change current site copy to fit its layout. Reflow the existing words as needed.

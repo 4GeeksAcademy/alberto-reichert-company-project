@@ -6,7 +6,7 @@ Current milestone state, what has been delivered, and what comes next.
 
 ---
 
-## Current milestone: Public website — Phase 2 visual system
+## Current milestone: Public website — Phase 3 first half and mobile hero
 
 **Goal:** Build the Brasaland public website incrementally, preserving the approved form contract and bilingual customer experience.
 
@@ -25,6 +25,12 @@ Current milestone state, what has been delivered, and what comes next.
 | Design Phase 2 (in progress) | Implemented local licensed Big Shoulders Display 800 and Figtree 400/600/700, palette tokens, shared charcoal header, and responsive charcoal hero with local reference artwork. Focus styling was corrected on both pages and documented in the design spec. The detailed real-browser matrix covered both pages/locales at 375 and 1280 px: 8 scenarios, 116 distinct focus stops (including skip link and open mobile menu), and 144 text/control contrast measures; zero failures in the final run. Measured examples at desktop: nav cream 16.42:1 resting and gold 10.27:1 hovered; homepage hero title 12.82:1, hero body 12.03:1, CTA text 5.88:1 and CTA boundary 5.88:1; application copy 5.00–16.74:1. Focus rings sampled against adjacent rendered surfaces; all observed minima ≥3:1. The CTA hover is verified using computed CSS fill/filter (no non-none filter is active), not independent rendered-pixel sampling. CSS rebuilt after the final nav class change. The older 16-case suite remains separate evidence for axe, overflow, remote fonts, browser errors, assets, and interactions; do not treat it as covering the detailed focus/hover matrix. Parsed JSON-LD on both pages matches commit `37737c0`; this does not establish byte-for-byte identity. Evidence is outside the repository at `/workspaces/brasaland-check/phase2/`; detailed test script `/workspaces/brasaland-check/verify-focus-and-contrast.cjs`; prior suite `/workspaces/brasaland-check/verify-phase2.cjs`. |
 | SEO phases 1–3 | Approved SEO spec; added bilingual metadata, JSON-LD, favicon, and a visible bilingual FAQ with FAQPage schema |
 | Navigation | Added a shared responsive bilingual header, keyboard-accessible mobile menu, and navigation specification |
+
+### Phase 3 first half and mobile hero
+
+Implemented the first half of Phase 3: the Nuestra historia band with 2008/14/2 metrics, three illustrated Por qué Brasaland columns, and full-bleed Medellín/Miami location panels. Preserved existing copy and section IDs; the burger drawing remains inline SVG and the other new illustrations are local assets. Added bilingual metric labels and artwork accessible names, wired to the existing language-change event. Below 768px, the hero artwork is a full-width 300px cover crop; the CTA-to-first-visible-spark distance is measured from rendered artwork pixels.
+
+Final rebuilt CSS passed `/workspaces/brasaland-check/verify-phase2.cjs` (34 cases, zero failures; includes axe, responsiveness, overflow, occlusion, and JSON-LD checks) and `/workspaces/brasaland-check/verify-focus-and-contrast.cjs` (28 scenarios, 342 focus stops, 862 rendered contrast measures, zero failures). Evidence and screenshots are under `/workspaces/brasaland-check/phase2/`. Screenshot images could not be visually opened in this environment. Test scripts remain outside the repository. No commit made.
 
 ### Wide-screen hero correction
 

@@ -43,7 +43,7 @@ Use each field name as both its `name` and `id`. For radio and checkbox groups, 
 - Grilled food restaurant chain, founded in 2008 in Medellín as a single family-run location (7)
 - 14 company-owned restaurants in Colombia and Florida (7)
 - Three commitments: the same taste in Medellín or Miami, warm and consistent service, a fast kitchen (9)
-- Headquarters in Medellín, office in Miami; led by Mariana Restrepo, the founder's daughter (13)
+- Headquarters in Medellín and office in Miami (13)
 - A Brasaland burger is prepared and presented the same way in every kitchen (25)
 - Brasa Points is the loyalty programme (69)
 

@@ -130,7 +130,7 @@
     <a class="sr-only rounded-md bg-cream px-4 py-3 text-charcoal focus:not-sr-only focus:fixed focus:left-4 focus:top-20 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
 
     <header class="relative z-20 bg-charcoal text-cream">
-      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-5 py-3 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
         <a class="order-1 inline-flex min-h-11 items-center gap-2 font-display text-3xl font-extrabold tracking-tight text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome"><svg class="h-8 w-6 shrink-0" viewBox="0 0 26 34" aria-hidden="true" focusable="false"><path d="M13 0C15 8 25 12 25 22C25 29 20 34 13 34C6 34 1 29 1 22C1 16 5 13 6 8C9 10 10 13 10 15C13 11 14 6 13 0Z" fill="var(--color-orange)"></path><path d="M14 15C15 20 19 21 19 26C19 30 16 32 13 32C10 32 7 30 7 26C7 23 9 22 10 19C12 20 12 21 12 22C14 20 14 18 14 15Z" fill="var(--color-gold)"></path></svg><span data-i18n="common.brand">Brasaland</span></a>
         <button class="order-2 ml-auto min-h-11 rounded-md border-2 border-cream px-3 py-2 font-semibold text-cream focus:outline-2 focus:outline-offset-2 focus:outline-gold" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
         <nav id="primary-navigation" class="order-4 w-full lg:order-2 lg:w-auto" aria-label="Navegación principal" data-i18n-attr="aria-label:common.primaryNav">
@@ -149,66 +149,88 @@
 
     <main id="contenido">
       <section id="inicio" class="relative isolate overflow-hidden bg-charcoal text-cream">
-        <div class="relative z-10 mx-auto max-w-7xl px-5 pb-0 pt-12 sm:px-6 sm:pt-16 lg:min-h-[680px] lg:px-8 lg:pt-20 lg:pb-[220px]">
+        <div class="hero-copy relative z-10 mx-auto max-w-7xl px-5 pb-0 pt-12 sm:px-6 sm:pt-16 lg:min-h-[680px] lg:px-8 lg:pt-20 lg:pb-[220px]">
           <div class="relative z-10 max-w-[600px]">
             <p class="mb-4 font-bold text-gold" data-i18n="home.eyebrow">Brasaland · Desde Medellín, para compartir</p>
             <h1 class="text-[52px] font-extrabold leading-[0.95] tracking-tight text-cream sm:text-[60px] lg:text-[clamp(64px,7.4vw,96px)]" data-i18n="home.heroTitle">El sabor de la brasa, con la calidez de siempre.</h1>
             <p class="mt-6 max-w-xl text-lg leading-8 text-cream sm:text-xl" data-i18n="home.heroText">Comida que sabe igual en Medellín o Miami, un servicio cálido y consistente, y una cocina que se mueve rápido.</p>
-            <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange px-7 py-3 text-lg font-bold text-charcoal hover:brightness-95 focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
+            <a class="hero-cta mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange px-7 py-3 text-lg font-bold text-charcoal hover:brightness-95 focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
           </div>
         </div>
         <img class="hero-art" src="assets/hero-grill.svg" width="1280" height="680" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
       </section>
 
-      <section id="historia" class="bg-white py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.historyTitle">Nuestra historia</h2>
-          <p class="mt-6 text-lg leading-8 text-stone-600" data-i18n="home.historyText">Brasaland nació en 2008 en Medellín, como un restaurante familiar. Hoy somos una cadena de 14 restaurantes propios en Colombia y Florida.</p>
-          <p class="mt-4 text-lg leading-8 text-stone-600" data-i18n="home.leadershipText">Desde nuestra sede en Medellín y nuestra oficina de Miami, Mariana Restrepo, hija del fundador, lidera Brasaland.</p>
+      <section id="historia" class="story-band bg-orange text-charcoal">
+        <div class="story-inner mx-auto grid max-w-7xl items-center gap-10 px-5 py-14 sm:px-6 sm:py-16 lg:grid-cols-[1fr_1.1fr] lg:gap-16 lg:px-8 lg:py-20">
+          <div>
+            <h2 class="text-4xl font-extrabold leading-none sm:text-5xl lg:text-6xl" data-i18n="home.historyTitle">Nuestra historia</h2>
+            <p class="mt-5 max-w-2xl text-lg leading-8 sm:text-xl" data-i18n="home.historyText">Brasaland nació en 2008 en Medellín, como un restaurante familiar. Hoy somos una cadena de 14 restaurantes propios en Colombia y Florida.</p>
+          </div>
+          <dl class="story-stats grid grid-cols-3 gap-3 sm:gap-6">
+            <div><dt data-i18n="home.statFoundedLabel">Año de fundación</dt><dd>2008</dd></div>
+            <div><dt data-i18n="home.statRestaurantsLabel">Restaurantes</dt><dd>14</dd></div>
+            <div><dt data-i18n="home.statCountriesLabel">Países</dt><dd>2</dd></div>
+          </dl>
         </div>
       </section>
 
-      <section id="por-que" class="bg-stone-100 py-16 sm:py-20">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.whyTitle">Por qué Brasaland</h2>
-          <p class="mt-4 max-w-3xl text-lg leading-8 text-stone-600" data-i18n="home.whyIntro">Hay cosas que nos definen en cada mesa y en cada cocina.</p>
-          <div class="mt-10 grid gap-6 md:grid-cols-3">
-            <article class="rounded-2xl border border-stone-300 bg-stone-50 p-6 shadow-sm">
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.promiseTasteTitle">El mismo sabor</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.promiseTasteText">Nuestra comida sabe igual, la disfrutes en Medellín o en Miami.</p>
+      <section id="por-que" class="why-section bg-cream py-16 sm:py-20">
+        <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+          <h2 class="text-4xl font-extrabold leading-none text-charcoal sm:text-5xl lg:text-6xl" data-i18n="home.whyTitle">Por qué Brasaland</h2>
+          <p class="mt-4 max-w-3xl text-lg leading-8 text-charcoal sm:text-xl" data-i18n="home.whyIntro">Hay cosas que nos definen en cada mesa y en cada cocina.</p>
+          <div class="promise-grid mt-10 grid gap-8 md:grid-cols-3 md:gap-6">
+            <article class="promise-card">
+              <svg class="promise-art burger-art" viewBox="0 0 360 260" role="img" aria-label="Dos hamburguesas iguales, una en Medellín y otra en Miami" data-i18n-attr="aria-label:home.promiseTasteArtAlt">
+                <rect width="360" height="260" fill="#FFB627"></rect><rect y="196" width="360" height="64" fill="#9C3410"></rect>
+                <g><ellipse cx="96" cy="200" rx="76" ry="9" fill="#6E220A"></ellipse><path d="M36 116C36 78 62 62 96 62C130 62 156 78 156 116Z" fill="#E07B2A"></path><path d="M118 65C142 72 156 88 156 116H132C134 92 130 76 118 65Z" fill="#B9551A"></path><path d="M30 118H162L154 132L142 124L128 134L114 124L98 134L82 124L68 134L54 124L40 132Z" fill="#5E8C2E"></path><rect x="32" y="134" width="128" height="24" rx="12" fill="#3B1B10"></rect><path d="M40 158H152V170C152 184 144 192 132 192H60C48 192 40 184 40 170Z" fill="#E07B2A"></path><path d="M70 82l9-4M96 76l9 1M84 98l9-3" stroke="#FFE9AE" stroke-width="5" stroke-linecap="round"></path></g>
+                <g transform="translate(168 0)"><ellipse cx="96" cy="200" rx="76" ry="9" fill="#6E220A"></ellipse><path d="M36 116C36 78 62 62 96 62C130 62 156 78 156 116Z" fill="#E07B2A"></path><path d="M118 65C142 72 156 88 156 116H132C134 92 130 76 118 65Z" fill="#B9551A"></path><path d="M30 118H162L154 132L142 124L128 134L114 124L98 134L82 124L68 134L54 124L40 132Z" fill="#5E8C2E"></path><rect x="32" y="134" width="128" height="24" rx="12" fill="#3B1B10"></rect><path d="M40 158H152V170C152 184 144 192 132 192H60C48 192 40 184 40 170Z" fill="#E07B2A"></path><path d="M70 82l9-4M96 76l9 1M84 98l9-3" stroke="#FFE9AE" stroke-width="5" stroke-linecap="round"></path></g>
+                <g font-family="Figtree, sans-serif" font-weight="700" font-size="18" fill="#FFF3DF" text-anchor="middle"><text x="96" y="238">Medellín</text><text x="264" y="238">Miami</text></g>
+              </svg>
+              <h3 class="mt-5 text-3xl font-extrabold leading-tight text-charcoal" data-i18n="home.promiseTasteTitle">El mismo sabor</h3>
+              <p class="mt-2 text-base leading-7 text-charcoal" data-i18n="home.promiseTasteText">Nuestra comida sabe igual, la disfrutes en Medellín o en Miami.</p>
             </article>
-            <article class="rounded-2xl border border-stone-300 bg-stone-50 p-6 shadow-sm">
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.promiseServiceTitle">Una bienvenida cálida</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.promiseServiceText">Te recibimos con un servicio cálido y consistente.</p>
+            <article class="promise-card">
+              <img class="promise-art" src="assets/welcome-door.svg" alt="Una puerta de restaurante abierta con luz cálida" data-i18n-attr="alt:home.promiseServiceArtAlt" width="360" height="260">
+              <h3 class="mt-5 text-3xl font-extrabold leading-tight text-charcoal" data-i18n="home.promiseServiceTitle">Una bienvenida cálida</h3>
+              <p class="mt-2 text-base leading-7 text-charcoal" data-i18n="home.promiseServiceText">Te recibimos con un servicio cálido y consistente.</p>
             </article>
-            <article class="rounded-2xl border border-stone-300 bg-stone-50 p-6 shadow-sm">
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.promiseKitchenTitle">La brasa en movimiento</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.promiseKitchenText">Nuestra cocina se mueve rápido para que cada visita se sienta bien atendida.</p>
+            <article class="promise-card">
+              <img class="promise-art" src="assets/grill-spatula.svg" alt="Una espátula sobre la parrilla y el fuego" data-i18n-attr="alt:home.promiseKitchenArtAlt" width="360" height="260">
+              <h3 class="mt-5 text-3xl font-extrabold leading-tight text-charcoal" data-i18n="home.promiseKitchenTitle">La brasa en movimiento</h3>
+              <p class="mt-2 text-base leading-7 text-charcoal" data-i18n="home.promiseKitchenText">Nuestra cocina se mueve rápido para que cada visita se sienta bien atendida.</p>
             </article>
           </div>
-          <p class="mt-8 max-w-3xl text-lg leading-8 text-stone-600" data-i18n="home.burgerConsistency">En cada cocina, una hamburguesa Brasaland se prepara y se presenta de la misma manera.</p>
+          <p class="mt-8 max-w-3xl text-lg leading-8 text-charcoal" data-i18n="home.burgerConsistency">En cada cocina, una hamburguesa Brasaland se prepara y se presenta de la misma manera.</p>
         </div>
       </section>
 
-      <section id="ubicaciones" class="bg-white py-16 sm:py-20">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.locationsTitle">Dónde estamos</h2>
-          <p class="mt-4 max-w-3xl text-lg leading-8 text-stone-600" data-i18n="home.locationsIntro">Nuestra historia comenzó en Medellín y hoy compartimos nuestra cocina entre Colombia y Florida.</p>
-          <div class="mt-8 grid gap-6 sm:grid-cols-2">
-            <article class="rounded-2xl border border-stone-300 bg-stone-50 p-6 shadow-sm">
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.medellinTitle">Medellín, Colombia</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.medellinText">Aquí está nuestra sede y aquí comenzó Brasaland.</p>
-            </article>
-            <article class="rounded-2xl border border-stone-300 bg-stone-50 p-6 shadow-sm">
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.miamiTitle">Miami, Florida</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.miamiText">Nuestra oficina de Miami coordina los restaurantes de Florida.</p>
-            </article>
+      <section id="ubicaciones" class="locations-section">
+        <div class="locations-intro bg-cream px-5 py-14 sm:px-6 sm:py-16 lg:px-8">
+          <div class="mx-auto max-w-7xl">
+            <h2 class="text-4xl font-extrabold leading-none text-charcoal sm:text-5xl lg:text-6xl" data-i18n="home.locationsTitle">Dónde estamos</h2>
+            <p class="mt-4 max-w-3xl text-lg leading-8 text-charcoal sm:text-xl" data-i18n="home.locationsIntro">Nuestra historia comenzó en Medellín y hoy compartimos nuestra cocina entre Colombia y Florida.</p>
           </div>
+        </div>
+        <div class="location-panels grid">
+          <article class="location-panel medellin-panel">
+            <img class="location-art" src="assets/medellin-landscape.svg" alt="" aria-hidden="true" width="640" height="520">
+            <div class="location-copy">
+              <h3 class="text-4xl font-extrabold leading-none text-cream sm:text-5xl" data-i18n="home.medellinTitle">Medellín, Colombia</h3>
+              <p class="mt-3 max-w-sm text-lg leading-7 text-cream" data-i18n="home.medellinText">Aquí está nuestra sede y aquí comenzó Brasaland.</p>
+            </div>
+          </article>
+          <article class="location-panel miami-panel">
+            <picture class="location-art"><source media="(max-width: 767px)" srcset="assets/miami-coast-no-palm.svg"><img src="assets/miami-coast.svg" alt="" aria-hidden="true" width="640" height="520"></picture>
+            <div class="location-copy">
+              <h3 class="text-4xl font-extrabold leading-none text-charcoal sm:text-5xl" data-i18n="home.miamiTitle">Miami, Florida</h3>
+              <p class="mt-3 max-w-sm text-lg leading-7 text-charcoal" data-i18n="home.miamiText">Nuestra oficina de Miami coordina los restaurantes de Florida.</p>
+            </div>
+          </article>
         </div>
       </section>
 
       <section id="brasa-points" class="bg-stone-900 py-16 text-stone-50 sm:py-20">
-        <div class="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
+        <div class="mx-auto grid max-w-7xl items-center gap-8 px-5 sm:px-6 md:grid-cols-2 lg:px-8">
           <div>
             <p class="font-semibold uppercase tracking-wide text-amber-400" data-i18n="common.points">Brasa Points</p>
             <h2 class="mt-3 text-3xl font-bold tracking-tight text-stone-50 sm:text-4xl" data-i18n="home.loyaltyTitle">Nuestra fidelización tiene nombre propio.</h2>
@@ -221,7 +243,7 @@
       </section>
 
       <section id="preguntas-frecuentes" class="bg-white py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
           <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.faqTitle">Preguntas frecuentes</h2>
           <div class="mt-8 space-y-8">
             <div>
@@ -249,7 +271,7 @@
       </section>
 
       <section id="contacto" class="bg-stone-100 py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-4xl px-5 text-center sm:px-6 lg:px-8">
           <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.contactTitle">Brasaland, cerca de ti</h2>
           <p class="mt-5 text-lg leading-8 text-stone-600" data-i18n="home.contactText">Desde Medellín hasta Florida, seguimos compartiendo el sabor de la brasa y un servicio cálido.</p>
           <p class="mt-6 font-semibold text-stone-900"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia</p>
@@ -260,7 +282,7 @@
     </main>
 
     <footer class="bg-stone-900 py-10 text-stone-50">
-      <div class="mx-auto flex max-w-7xl flex-col gap-6 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
         <div>
           <p class="text-xl font-bold" data-i18n="common.brand">Brasaland</p>
           <p class="mt-2 text-stone-200"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia · <span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
