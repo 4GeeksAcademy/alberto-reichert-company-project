@@ -3,32 +3,122 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Brasaland: comida a la brasa, servicio cálido y consistente, y una cocina que se mueve rápido. Conoce nuestra historia y Brasa Points." data-i18n-attr="content:home.metaDescription">
+    <link rel="icon" type="image/svg+xml" href="assets/brasa-illustration.svg">
+    <meta name="description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.metaDescription">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Brasaland | Sabor que nos une" data-i18n-attr="content:home.title">
-    <meta property="og:description" content="Conoce Brasaland: nacimos en Medellín y compartimos nuestra cocina entre Colombia y Florida." data-i18n-attr="content:home.ogDescription">
+    <meta property="og:title" content="Brasaland | Restaurantes a la brasa en Colombia y Florida" data-i18n-attr="content:home.ogTitle">
+    <meta property="og:description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.ogDescription">
     <meta property="og:locale" content="es_CO" data-i18n-attr="content:home.ogLocale">
-    <title data-i18n="home.title">Brasaland | Sabor que nos une</title>
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Brasaland | Restaurantes a la brasa en Colombia y Florida" data-i18n-attr="content:home.twitterTitle">
+    <meta name="twitter:description" content="Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points." data-i18n-attr="content:home.twitterDescription">
+    <title data-i18n="home.title">Brasaland | Restaurantes a la brasa en Colombia y Florida</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="i18n.js" defer></script>
-    <script type="application/ld+json" id="organization-schema">
+    <script src="nav.js" defer></script>
+    <script type="application/ld+json" id="website-schema">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Brasaland",
-        "description": "Cadena de restaurantes de comida a la brasa fundada en Medellín en 2008, con 14 restaurantes propios en Colombia y Florida.",
-        "foundingDate": "2008",
-        "address": [
+        "@graph": [
           {
-            "@type": "PostalAddress",
-            "addressLocality": "Medellín",
-            "addressCountry": "CO"
+            "@type": "Organization",
+            "@id": "./#organization",
+            "name": "Brasaland",
+            "description": "Cadena de restaurantes de comida a la brasa fundada en Medellín en 2008, con 14 restaurantes propios en Colombia y Florida.",
+            "foundingDate": "2008",
+            "address": [
+              {
+                "@type": "PostalAddress",
+                "addressLocality": "Medellín",
+                "addressCountry": "CO"
+              },
+              {
+                "@type": "PostalAddress",
+                "addressLocality": "Miami",
+                "addressRegion": "Florida",
+                "addressCountry": "US"
+              }
+            ]
           },
           {
-            "@type": "PostalAddress",
-            "addressLocality": "Miami",
-            "addressRegion": "Florida",
-            "addressCountry": "US"
+            "@type": "WebSite",
+            "@id": "./#website",
+            "name": "Brasaland",
+            "inLanguage": ["es", "en"],
+            "publisher": {
+              "@id": "./#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "./#webpage",
+            "name": "Brasaland | Restaurantes a la brasa en Colombia y Florida",
+            "description": "Restaurantes de comida a la brasa nacidos en Medellín en 2008. Conoce nuestra historia, dónde estamos en Colombia y Florida, y cómo unirte a Brasa Points.",
+            "inLanguage": "es",
+            "isPartOf": {
+              "@id": "./#website"
+            },
+            "about": {
+              "@id": "./#organization"
+            },
+            "hasPart": {
+              "@id": "./#faqpage"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "./#faqpage",
+            "inLanguage": "es",
+            "isPartOf": {
+              "@id": "./#webpage"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "@id": "./#faq-que-es-brasaland",
+                "name": "¿Qué es Brasaland?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Brasaland es una cadena de restaurantes de comida a la brasa fundada en Medellín en 2008. Conserva un sabor de brasa consistente, un servicio cálido y una cocina que se mueve rápido."
+                }
+              },
+              {
+                "@type": "Question",
+                "@id": "./#faq-donde-opera-brasaland",
+                "name": "¿Dónde opera Brasaland?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Brasaland opera en Colombia y en Florida, Estados Unidos. Su sede está en Medellín y su oficina en Miami coordina los restaurantes de Florida."
+                }
+              },
+              {
+                "@type": "Question",
+                "@id": "./#faq-cuantos-restaurantes",
+                "name": "¿Cuántos restaurantes tiene Brasaland?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Brasaland tiene 14 restaurantes propios. Operan en Colombia y Florida."
+                }
+              },
+              {
+                "@type": "Question",
+                "@id": "./#faq-que-es-brasa-points",
+                "name": "¿Qué es Brasa Points?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Brasa Points es el programa de lealtad de Brasaland. Permite que los clientes se registren y reciban información según sus preferencias."
+                }
+              },
+              {
+                "@type": "Question",
+                "@id": "./#faq-como-unirse",
+                "name": "¿Cómo puedo unirme a Brasa Points?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puedes abrir el formulario de Brasa Points desde esta página y completar tus datos. El formulario también permite indicar qué novedades deseas recibir."
+                }
+              }
+            ]
           }
         ]
       }
@@ -38,23 +128,20 @@
     <a class="sr-only rounded-md bg-stone-50 px-4 py-3 text-stone-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#contenido" data-i18n="common.skip">Saltar al contenido</a>
 
     <header class="border-b border-stone-200 bg-stone-50">
-      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <a class="text-2xl font-bold tracking-tight text-stone-900" href="#inicio" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome" data-i18n="common.brand">Brasaland</a>
-        <button class="min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" data-language-toggle aria-label="Cambiar idioma a inglés" data-i18n-attr="aria-label:common.languageAction"><span data-language-current>ES · Español</span></button>
-        <details class="group relative">
-          <summary class="cursor-pointer list-none rounded-md border border-stone-500 px-4 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700 sm:hidden">
-            <span class="group-open:hidden" data-i18n="common.openMenu">Abrir menú</span>
-            <span class="hidden group-open:inline" data-i18n="common.closeMenu">Cerrar menú</span>
-          </summary>
-          <nav class="absolute right-0 z-20 mt-2 hidden w-64 rounded-lg border border-stone-300 bg-stone-50 p-4 shadow-lg group-open:block sm:static sm:mt-0 sm:block sm:w-auto sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none" aria-label="Navegación principal" data-i18n-attr="aria-label:common.primaryNav">
-            <ul class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-              <li><a class="font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
-              <li><a class="font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
-              <li><a class="font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
-              <li><a class="font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
-            </ul>
-          </nav>
-        </details>
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-4 sm:px-6 lg:flex-nowrap lg:justify-between lg:gap-3 lg:px-8">
+        <a class="order-1 inline-flex min-h-11 items-center text-2xl font-bold tracking-tight text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html" aria-label="Brasaland, inicio" data-i18n-attr="aria-label:common.brandHome" data-i18n="common.brand">Brasaland</a>
+        <button class="order-2 ml-auto min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" data-i18n="common.menu" hidden>Menú</button>
+        <nav id="primary-navigation" class="order-4 w-full lg:order-2 lg:w-auto" aria-label="Navegación principal" data-i18n-attr="aria-label:common.primaryNav">
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-3 xl:gap-6">
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#por-que" data-i18n="home.navWhy">Por qué Brasaland</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#preguntas-frecuentes" data-i18n="home.navFaq">Preguntas frecuentes</a></li>
+            <li><a class="inline-flex min-h-11 items-center font-medium text-orange-700 underline-offset-4 hover:text-orange-800 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="index.html#contacto" data-i18n="home.navContact">Contacto</a></li>
+          </ul>
+        </nav>
+        <button class="order-3 min-h-11 rounded-md border border-stone-500 px-3 py-2 font-semibold text-stone-900 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" type="button" lang="en" data-language-toggle aria-label="English" data-i18n-attr="aria-label:common.languageAction,lang:common.languageTargetLang"><span data-language-current>English</span></button>
       </div>
     </header>
 
@@ -68,7 +155,7 @@
             <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-orange-700" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
           </div>
           <div class="flex justify-center md:justify-end">
-            <img class="h-48 w-48 sm:h-64 sm:w-64 lg:h-80 lg:w-80" src="assets/brasa-illustration.svg" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
+            <img class="h-48 w-48 sm:h-64 sm:w-64 lg:h-80 lg:w-80" src="assets/brasa-illustration.svg" width="320" height="320" alt="Ilustración de una llama sobre una parrilla." data-i18n-attr="alt:home.heroAlt">
           </div>
         </div>
       </section>
@@ -129,6 +216,34 @@
           </div>
           <div class="md:text-right">
             <a class="inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-amber-400" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="preguntas-frecuentes" class="bg-white py-16 sm:py-20">
+        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.faqTitle">Preguntas frecuentes</h2>
+          <div class="mt-8 space-y-8">
+            <div>
+              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqWhatQuestion">¿Qué es Brasaland?</h3>
+              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqWhatAnswer">Brasaland es una cadena de restaurantes de comida a la brasa fundada en Medellín en 2008. Conserva un sabor de brasa consistente, un servicio cálido y una cocina que se mueve rápido.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqWhereQuestion">¿Dónde opera Brasaland?</h3>
+              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqWhereAnswer">Brasaland opera en Colombia y en Florida, Estados Unidos. Su sede está en Medellín y su oficina en Miami coordina los restaurantes de Florida.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqCountQuestion">¿Cuántos restaurantes tiene Brasaland?</h3>
+              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqCountAnswer">Brasaland tiene 14 restaurantes propios. Operan en Colombia y Florida.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqPointsQuestion">¿Qué es Brasa Points?</h3>
+              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqPointsAnswer">Brasa Points es el programa de lealtad de Brasaland. Permite que los clientes se registren y reciban información según sus preferencias.</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqJoinQuestion">¿Cómo puedo unirme a Brasa Points?</h3>
+              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqJoinAnswer">Puedes abrir el formulario de Brasa Points desde esta página y completar tus datos. El formulario también permite indicar qué novedades deseas recibir.</p>
+            </div>
           </div>
         </div>
       </section>
