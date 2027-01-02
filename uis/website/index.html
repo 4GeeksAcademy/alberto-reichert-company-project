@@ -220,7 +220,11 @@
             </div>
           </article>
           <article class="location-panel miami-panel">
-            <picture class="location-art"><source media="(max-width: 767px)" srcset="assets/miami-coast-no-palm.svg"><img src="assets/miami-coast.svg" alt="" aria-hidden="true" width="640" height="520"></picture>
+            <img class="location-art" src="assets/miami-coast-no-palm.svg" alt="" aria-hidden="true" width="640" height="520">
+            <svg class="miami-palm" viewBox="420 170 240 350" aria-hidden="true" focusable="false">
+              <path d="M512 490C506 400 516 320 540 252L552 256C532 322 526 400 532 490Z" fill="#2B120C"></path>
+              <path d="M546 254C516 214 462 214 436 250C474 236 512 240 546 254ZM546 254C540 206 500 176 462 182C500 196 526 222 546 254ZM546 254C556 208 594 182 630 190C596 202 568 226 546 254ZM546 254C580 222 626 228 646 262C612 244 578 244 546 254ZM546 254C512 256 484 286 484 320C502 288 522 268 546 254ZM546 254C580 260 604 290 602 324C588 292 570 270 546 254Z" fill="#2B120C"></path>
+            </svg>
             <div class="location-copy">
               <h3 class="text-4xl font-extrabold leading-none text-charcoal sm:text-5xl" data-i18n="home.miamiTitle">Miami, Florida</h3>
               <p class="mt-3 max-w-sm text-lg leading-7 text-charcoal" data-i18n="home.miamiText">Nuestra oficina de Miami coordina los restaurantes de Florida.</p>
@@ -229,72 +233,78 @@
         </div>
       </section>
 
-      <section id="brasa-points" class="bg-stone-900 py-16 text-stone-50 sm:py-20">
-        <div class="mx-auto grid max-w-7xl items-center gap-8 px-5 sm:px-6 md:grid-cols-2 lg:px-8">
+      <section id="brasa-points" class="bg-green py-16 text-cream sm:py-20">
+        <div class="mx-auto grid max-w-7xl items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
           <div>
-            <p class="font-semibold uppercase tracking-wide text-amber-400" data-i18n="common.points">Brasa Points</p>
-            <h2 class="mt-3 text-3xl font-bold tracking-tight text-stone-50 sm:text-4xl" data-i18n="home.loyaltyTitle">Nuestra fidelización tiene nombre propio.</h2>
-            <p class="mt-5 max-w-2xl text-lg leading-8 text-stone-200" data-i18n="home.loyaltyText">Brasa Points es el programa de fidelización de Brasaland.</p>
+            <p class="font-semibold uppercase text-cream" data-i18n="common.points">Brasa Points</p>
+            <h2 class="mt-3 text-4xl leading-none text-cream sm:text-5xl lg:text-6xl" data-i18n="home.loyaltyTitle">Nuestra fidelización tiene nombre propio.</h2>
+            <p class="mt-5 max-w-2xl text-lg leading-8 text-cream" data-i18n="home.loyaltyText">Brasa Points es el programa de fidelización de Brasaland.</p>
+            <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange px-6 py-3 font-bold text-charcoal focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
           </div>
-          <div class="md:text-right">
-            <a class="inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-amber-400" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
+          <svg class="block w-full" viewBox="0 0 520 340" aria-hidden="true" focusable="false">
+            <g transform="rotate(-7 260 170)"><rect x="66" y="56" width="400" height="244" rx="18" fill="#06211A"></rect><rect x="52" y="40" width="400" height="244" rx="18" fill="#F26A1B"></rect>
+              <path d="M52 212C130 180 190 240 270 214C340 190 400 226 452 204V266C452 276 444 284 434 284H70C60 284 52 276 52 266Z" fill="#1C1512"></path>
+              <path d="M376 74C384 106 424 122 424 162C424 190 404 208 376 208C348 208 328 190 328 162C328 138 344 126 348 106C360 114 364 126 364 134C376 118 380 98 376 74Z" fill="#1C1512"></path><path d="M380 134C384 154 400 158 400 178C400 194 388 202 376 202C364 202 352 194 352 178C352 166 360 162 364 150C372 154 372 158 372 162C380 154 380 146 380 134Z" fill="#FFC34D"></path>
+              <text x="82" y="116" font-family="'Big Shoulders Display', Impact, sans-serif" font-weight="800" font-size="54" fill="#1C1512">Brasa</text><text x="82" y="166" font-family="'Big Shoulders Display', Impact, sans-serif" font-weight="800" font-size="54" fill="#1C1512">Points</text></g>
+          </svg>
+        </div>
+      </section>
+
+      <section id="preguntas-frecuentes" class="bg-cream py-16 sm:py-20">
+        <div class="mx-auto grid max-w-7xl gap-x-12 gap-y-8 px-5 sm:px-6 md:grid-cols-2 lg:grid-cols-3 lg:px-8">
+          <h2 class="text-4xl leading-none text-charcoal sm:text-5xl lg:text-6xl" data-i18n="home.faqTitle">Preguntas frecuentes</h2>
+          <div class="contents">
+            <div>
+              <h3 class="font-figtree text-xl font-bold text-rust" data-i18n="home.faqWhatQuestion">¿Qué es Brasaland?</h3>
+              <p class="mt-3 leading-7 text-charcoal" data-i18n="home.faqWhatAnswer">Brasaland es una cadena de restaurantes de comida a la brasa fundada en Medellín en 2008. Conserva un sabor de brasa consistente, un servicio cálido y una cocina que se mueve rápido.</p>
+            </div>
+            <div>
+              <h3 class="font-figtree text-xl font-bold text-rust" data-i18n="home.faqWhereQuestion">¿Dónde opera Brasaland?</h3>
+              <p class="mt-3 leading-7 text-charcoal" data-i18n="home.faqWhereAnswer">Brasaland opera en Colombia y en Florida, Estados Unidos. Su sede está en Medellín y su oficina en Miami coordina los restaurantes de Florida.</p>
+            </div>
+            <div>
+              <h3 class="font-figtree text-xl font-bold text-rust" data-i18n="home.faqCountQuestion">¿Cuántos restaurantes tiene Brasaland?</h3>
+              <p class="mt-3 leading-7 text-charcoal" data-i18n="home.faqCountAnswer">Brasaland tiene 14 restaurantes propios. Operan en Colombia y Florida.</p>
+            </div>
+            <div>
+              <h3 class="font-figtree text-xl font-bold text-rust" data-i18n="home.faqPointsQuestion">¿Qué es Brasa Points?</h3>
+              <p class="mt-3 leading-7 text-charcoal" data-i18n="home.faqPointsAnswer">Brasa Points es el programa de lealtad de Brasaland. Permite que los clientes se registren y reciban información según sus preferencias.</p>
+            </div>
+            <div>
+              <h3 class="font-figtree text-xl font-bold text-rust" data-i18n="home.faqJoinQuestion">¿Cómo puedo unirme a Brasa Points?</h3>
+              <p class="mt-3 leading-7 text-charcoal" data-i18n="home.faqJoinAnswer">Puedes abrir el formulario de Brasa Points desde esta página y completar tus datos. El formulario también permite indicar qué novedades deseas recibir.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="preguntas-frecuentes" class="bg-white py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
-          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.faqTitle">Preguntas frecuentes</h2>
-          <div class="mt-8 space-y-8">
-            <div>
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqWhatQuestion">¿Qué es Brasaland?</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqWhatAnswer">Brasaland es una cadena de restaurantes de comida a la brasa fundada en Medellín en 2008. Conserva un sabor de brasa consistente, un servicio cálido y una cocina que se mueve rápido.</p>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqWhereQuestion">¿Dónde opera Brasaland?</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqWhereAnswer">Brasaland opera en Colombia y en Florida, Estados Unidos. Su sede está en Medellín y su oficina en Miami coordina los restaurantes de Florida.</p>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqCountQuestion">¿Cuántos restaurantes tiene Brasaland?</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqCountAnswer">Brasaland tiene 14 restaurantes propios. Operan en Colombia y Florida.</p>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqPointsQuestion">¿Qué es Brasa Points?</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqPointsAnswer">Brasa Points es el programa de lealtad de Brasaland. Permite que los clientes se registren y reciban información según sus preferencias.</p>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-stone-900" data-i18n="home.faqJoinQuestion">¿Cómo puedo unirme a Brasa Points?</h3>
-              <p class="mt-3 leading-7 text-stone-600" data-i18n="home.faqJoinAnswer">Puedes abrir el formulario de Brasa Points desde esta página y completar tus datos. El formulario también permite indicar qué novedades deseas recibir.</p>
-            </div>
+      <section id="contacto" class="bg-charcoal py-16 text-cream sm:py-20">
+        <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+          <h2 class="text-4xl leading-none text-cream sm:text-5xl lg:text-6xl" data-i18n="home.contactTitle">Brasaland, cerca de ti</h2>
+          <p class="mt-5 max-w-2xl text-lg leading-8 text-cream" data-i18n="home.contactText">Desde Medellín hasta Florida, seguimos compartiendo el sabor de la brasa y un servicio cálido.</p>
+          <div class="mt-6 flex flex-wrap gap-x-16 gap-y-3 text-gold">
+            <p class="font-semibold"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia</p>
+            <p class="font-semibold"><span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
           </div>
-        </div>
-      </section>
-
-      <section id="contacto" class="bg-stone-100 py-16 sm:py-20">
-        <div class="mx-auto max-w-4xl px-5 text-center sm:px-6 lg:px-8">
-          <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl" data-i18n="home.contactTitle">Brasaland, cerca de ti</h2>
-          <p class="mt-5 text-lg leading-8 text-stone-600" data-i18n="home.contactText">Desde Medellín hasta Florida, seguimos compartiendo el sabor de la brasa y un servicio cálido.</p>
-          <p class="mt-6 font-semibold text-stone-900"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia</p>
-          <p class="mt-2 font-semibold text-stone-900"><span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
-          <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange-700 px-6 py-3 font-bold text-white hover:bg-orange-800 focus:outline-2 focus:outline-offset-2 focus:outline-charcoal" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
+          <a class="mt-8 inline-flex min-h-12 items-center justify-center rounded-lg bg-orange px-6 py-3 font-bold text-charcoal focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="application.html" data-i18n="common.join">Únete a Brasa Points</a>
         </div>
       </section>
     </main>
 
-    <footer class="bg-stone-900 py-10 text-stone-50">
+    <footer class="bg-charcoal py-10 text-cream">
       <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
         <div>
           <p class="text-xl font-bold" data-i18n="common.brand">Brasaland</p>
-          <p class="mt-2 text-stone-200"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia · <span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
+          <p class="mt-2 text-cream"><span data-i18n="common.headquarters">Sede</span>: Medellín, Colombia · <span data-i18n="common.office">Oficina</span>: Miami, Florida</p>
         </div>
         <nav aria-label="Navegación del pie de página" data-i18n-attr="aria-label:common.footerNav">
           <ul class="flex flex-wrap gap-x-6 gap-y-3">
-            <li><a class="font-medium text-amber-400 underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-amber-400" href="#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
-            <li><a class="font-medium text-amber-400 underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-amber-400" href="#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
-            <li><a class="font-medium text-amber-400 underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-amber-400" href="#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
+            <li><a class="font-medium text-gold underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="#historia" data-i18n="home.navHistory">Nuestra historia</a></li>
+            <li><a class="font-medium text-gold underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="#ubicaciones" data-i18n="home.navLocations">Dónde estamos</a></li>
+            <li><a class="font-medium text-gold underline-offset-4 hover:underline focus:outline-2 focus:outline-offset-2 focus:outline-gold" href="#brasa-points" data-i18n="home.navPoints">Brasa Points</a></li>
           </ul>
         </nav>
-        <p class="text-sm text-stone-200" data-i18n="home.footerLine">Brasaland · Medellín y Florida</p>
+        <p class="text-sm text-cream" data-i18n="home.footerLine">Brasaland · Medellín y Florida</p>
       </div>
     </footer>
   </body>

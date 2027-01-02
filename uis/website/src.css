@@ -232,6 +232,10 @@ picture.location-art {
 	width: min(100%, 34rem);
 }
 
+.miami-palm {
+	display: none;
+}
+
 @media (min-width: 640px) {
 	.location-panel {
 			min-height: 500px;
@@ -260,6 +264,19 @@ picture.location-art {
 		object-position: 50% 100%;
 	}
 
+	.miami-panel .location-art {
+		object-position: 100% 100%;
+	}
+
+	.miami-palm {
+		display: block;
+		position: absolute;
+		right: 0;
+		bottom: 0;
+		height: min(67%, 430px);
+		max-width: 42%;
+	}
+
 	.location-copy {
 		padding: 2.5rem 2.5rem;
 	}
@@ -280,8 +297,8 @@ picture.location-art {
 
 	.medellin-panel .location-copy {
 		width: 34rem;
-		max-width: calc(100% - max(2rem, calc((100vw - 80rem) / 2)));
-		margin-left: max(2rem, calc((100vw - 80rem) / 2));
+		max-width: calc(100% - max(2rem, calc((200% - 80rem) / 2)));
+		margin-left: max(2rem, calc((200% - 80rem) / 2));
 		padding-left: 0;
 	}
 }

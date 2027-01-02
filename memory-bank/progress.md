@@ -2,11 +2,11 @@
 
 Current milestone state, what has been delivered, and what comes next.
 
-**Last updated:** 2027-01-01
+**Last updated:** 2027-01-02
 
 ---
 
-## Current milestone: Public website — Phase 3 first half and mobile hero
+## Current milestone: Public website — Phase 3 second half
 
 **Goal:** Build the Brasaland public website incrementally, preserving the approved form contract and bilingual customer experience.
 
@@ -44,10 +44,17 @@ Final rebuilt CSS passed `verify-phase2.cjs`: 28 page/locale/width cases at 375/
 
 Test artifacts are under `/workspaces/brasaland-check/`. The `part6-audit.cjs` suite includes keyboard-typed incomplete date test cases (click-away and Tab-x3) in both locales.
 
+### Phase 3 second half
+
+Updated Brasa Points, FAQ, contact, and footer to the approved palette and responsive layout, including the inline reference card. Reanchored the Miami landscape and drew its complete palm separately; replaced Medellin's `100vw` alignment calculation with one based on the panel width. The existing text, translation bindings, IDs, links, and JSON-LD match commit `d59a67f`.
+
+Built the static CSS and ran `/workspaces/brasaland-check/verify-phase3-second-half.cjs` in headed Chromium: 22 ES/EN scenarios at widths 320–1920 px, including 1575 px, plus four actual 15 px scrollbar scenarios. All reported zero axe violations and no detected layout, focus, contrast, overflow, or artwork failures. Reviewed full-page screenshots at ES 1575 and EN 320, 768, and 1024 px. The separate focus/contrast suite passed 28 scenarios, 342 focus stops, and 848 measurements. Evidence: `/workspaces/brasaland-check/phase3-second-half/`.
+
+The SEO specification intentionally keeps JSON-LD in Spanish. Verification compares it with the Spanish FAQ in the raw HTML and checks the English FAQ against the SEO specification. No commit made.
+
 ### Next steps
 
-- Do not commit as part of the current task. Do not include Phase 3 sections or form-page redesign work.
-- Remaining separate acceptance items: comprehensively verify palette tokens and the spec's byte-for-byte JSON-LD criterion. Other landing-page sections retain pre-Phase-2 visuals and should remain out of this phase's change set.
+- Continue with the separately authorized application-page phase.
 
 ---
 
